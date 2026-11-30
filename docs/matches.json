@@ -1,6 +1,27 @@
 {
- "updated": "2026-11-30T19:35:52.470441+00:00",
+ "updated": "2026-11-30T20:05:41.766761+00:00",
  "jobs": [
+  {
+   "id": "wd:crowdstrike:/job/USA---Remote/Incident-Response-Consultant--Remote-_R30535",
+   "title": "Incident Response Consultant (Remote)",
+   "company": "CrowdStrike",
+   "location": "USA - Remote",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Incident-Response-Consultant--Remote-_R30535",
+   "verdict": "MAYBE (years not stated)",
+   "years": null,
+   "salary": "",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-11-30T20:03:38.755810+00:00",
+   "found": "2026-11-30T20:05:41.766761+00:00",
+   "favorite": false,
+   "source": "wd",
+   "fit": 45,
+   "skills": [],
+   "gaps": [],
+   "excerpt": "",
+   "workplace": "Remote"
+  },
   {
    "id": "wd:crowdstrike:/job/USA---Remote/Professional-Services-Technical-Operations-Engineer--Agentic-AI--Remote-_R30948",
    "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
