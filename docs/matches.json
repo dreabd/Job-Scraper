@@ -1,6 +1,99 @@
 {
- "updated": "2026-12-01T18:35:56.254388+00:00",
+ "updated": "2026-12-01T19:05:47.289857+00:00",
  "jobs": [
+  {
+   "id": "gh:andurilindustries:5312712007",
+   "title": "Technical Operations Engineer, Middle East",
+   "company": "Anduril",
+   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5312712007?gh_jid=5312712007",
+   "verdict": "GO (warm channel only)",
+   "years": 3,
+   "salary": "$113,000",
+   "flags": [
+    "clearance"
+   ],
+   "remote": false,
+   "posted": "2026-12-01T13:59:49-05:00",
+   "found": "2026-12-01T19:05:47.289857+00:00",
+   "favorite": false,
+   "source": "gh",
+   "fit": 44,
+   "skills": [
+    "Incident response",
+    "Root cause analysis",
+    "Linux"
+   ],
+   "gaps": [
+    "Security clearance",
+    "CS degree"
+   ],
+   "excerpt": "you have gained intimate familiarity. You\u2019ll also guide users through product employment and troubleshooting, advise account managers on how to structure an operation to ensure technical success, and communicate specific recommendations for product refinement to engineering teams. WHAT YOU\u2019LL DO Field execution and sustainment: Execute technical operations, conduct field maintenance, and ensure the performance of air defense systems. You will tackle complex issues across hardware, software, and networking in unstructured situations and drive them to resolution. You own incident response and root-cause analyses (RCAs) for systems in the field, conduct post-incident reviews, implement preventive measures, maintain support plans for hardware and software, and keep documentation current. No job is too small. Mission and product expertise: Develop a thorough understanding of the \u2026",
+   "workplace": "Hybrid"
+  },
+  {
+   "id": "gh:andurilindustries:5312725007",
+   "title": "Technical Operations Engineer, Andes",
+   "company": "Anduril",
+   "location": "Irvine, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5312725007?gh_jid=5312725007",
+   "verdict": "GO (warm channel only)",
+   "years": 3,
+   "salary": "$113,000",
+   "flags": [
+    "clearance"
+   ],
+   "remote": false,
+   "posted": "2026-12-01T13:56:23-05:00",
+   "found": "2026-12-01T19:05:47.289857+00:00",
+   "favorite": false,
+   "source": "gh",
+   "fit": 44,
+   "skills": [
+    "Incident response",
+    "Root cause analysis",
+    "Linux"
+   ],
+   "gaps": [
+    "Security clearance",
+    "CS degree"
+   ],
+   "excerpt": "requirements Incident response root-cause analyses (RCAs) for defense systems in the field Conduct post-incident reviews and implement preventive measures Maintain up-to-date documentation REQUIRED QUALIFICATIONS 3+ years of experience of strong problem solving in unstructured environments at the interface of hardware, software, and networking. Ability to climb towers to install, maintain, and repair sensor equipment and components including cameras, radars, and Pan Tilt Units (PTU). Experience performing preventative maintenance on tower structure components including guy wires, anchors, lightning protection systems and other structural elements to ensure structural integrity and safety. Ability to meet health and medical requirements in advance of deployments in accordance with DFARS 252.225-7040, DoDI 3020.41, and/or any additional requirements outlined by region or supporting \u2026",
+   "workplace": "Hybrid"
+  },
+  {
+   "id": "gh:andurilindustries:5312735007",
+   "title": "Technical Operations Engineer, Hazard Zone Deployment",
+   "company": "Anduril",
+   "location": "Irvine, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5312735007?gh_jid=5312735007",
+   "verdict": "GO (warm channel only)",
+   "years": 3,
+   "salary": "$113,000",
+   "flags": [
+    "clearance"
+   ],
+   "remote": false,
+   "posted": "2026-12-01T13:38:33-05:00",
+   "found": "2026-12-01T19:05:47.289857+00:00",
+   "favorite": false,
+   "source": "gh",
+   "fit": 56,
+   "skills": [
+    "Incident response",
+    "On-call",
+    "Root cause analysis",
+    "Linux",
+    "Python",
+    "Bash"
+   ],
+   "gaps": [
+    "Security clearance",
+    "CS degree"
+   ],
+   "excerpt": "QUALIFICATIONS 3+ years of experience of strong problem solving in unstructured environments at the interface of hardware, software, and networking Demonstrated ability to troubleshoot and support multiple distinct hardware/software systems concurrently, rapidly building working proficiency on new systems as the fielded fleet grows, rather than specializing in a single platform Working proficiency with Linux command-line environments and basic scripting (bash/Python) for remote diagnostics and log analysis Solid grasp of networking fundamentals (TCP/IP, VLANs, routing, firewall rules) sufficient to diagnose connectivity issues across fiber, RF, and mesh links in the field Comfortable providing remote/SSH-based diagnostic support and on-call incident response across geographically distributed sites Ability to travel to remote and/or hazardous regions of the world for up to two months at \u2026",
+   "workplace": "Hybrid"
+  },
   {
    "id": "gh:andurilindustries:5312937007",
    "title": "Site Reliability Engineer 2 - Production Engineering",
