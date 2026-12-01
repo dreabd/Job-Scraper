@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-01T17:05:48.092309+00:00",
+ "updated": "2026-12-01T17:35:44.025938+00:00",
  "jobs": [
+  {
+   "id": "gh:andurilindustries:5312937007",
+   "title": "Site Reliability Engineer 2 - Production Engineering",
+   "company": "Anduril",
+   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5312937007?gh_jid=5312937007",
+   "verdict": "GO",
+   "years": 2,
+   "salary": "$147,000",
+   "flags": [
+    "clearance",
+    "K8s required?"
+   ],
+   "remote": false,
+   "posted": "2026-12-01T12:04:07-05:00",
+   "found": "2026-12-01T17:35:44.025938+00:00",
+   "favorite": false,
+   "source": "gh",
+   "fit": 69,
+   "skills": [
+    "Incident response",
+    "On-call",
+    "Runbooks",
+    "Grafana",
+    "Prometheus",
+    "Terraform",
+    "Python",
+    "AWS",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Kubernetes",
+    "Go",
+    "Java",
+    "Security clearance",
+    "CS degree"
+   ],
+   "excerpt": "QUALIFICATIONS 2-4 years of engineering experience, including 2+ years in SRE, production operations, or infrastructure engineering Bachelor's degree in Computer Science, Engineering, or equivalent practical experience Hands-on experience troubleshooting Kubernetes in production, with an understanding of version lifecycles, patching, and ongoing operational risks Strong programming skills in one or more languages such as Go, Python, Rust, or Java, with the ability to build production-grade tooling Experience building and using observability tooling for metrics, logging, and tracing, such as Prometheus, Grafana, Datadog, or equivalent Hands-on experience with cloud platforms (AWS, Azure, or GCP) and infrastructure as code practices, preferably Terraform Ability to troubleshoot distributed systems issues across multiple layers of the stack and work with owning teams on durable fixes \u2026",
+   "workplace": "On-site"
+  },
   {
    "id": "hm:https://himalayas.app/companies/crowdstrike/jobs/incident-response-consultant-2826847714",
    "title": "Incident Response Consultant",
