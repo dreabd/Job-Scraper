@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-01T03:48:37.160598+00:00",
+ "updated": "2026-12-01T14:05:41.012473+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/crowdstrike/jobs/incident-response-consultant-2826847714",
+   "title": "Incident Response Consultant",
+   "company": "Crowdstrike",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/crowdstrike/jobs/incident-response-consultant-2826847714?utm_source=api",
+   "verdict": "MAYBE (years not stated)",
+   "years": null,
+   "salary": "$95,000\u2013$140,000/yr",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-01T11:28:23+00:00",
+   "found": "2026-12-01T14:05:41.012473+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 60,
+   "skills": [
+    "Incident response",
+    "Linux",
+    "AWS"
+   ],
+   "gaps": [],
+   "excerpt": "you have an Incident Response or Information Security background that you\u2019re not fully utilizing? Are you capable of operating as an individual contributor and interacting with customers? Do you love working around smart people who you can learn from and mentor on a daily basis? What You'll Do: Serve as part the technical team on incident response engagements Develop and use new methods to hunt for bad actors across large sets of data. Work under the direction of project leadership and outside counsel to conduct intrusion investigations Perform host and/or network-based forensics across Windows, Mac, and Linux platforms. Support the production of high-quality written and verbal reports, presentations, recommendations, and findings to key stakeholders including customer management, regulators, and legal counsel . What You'll Need: Successful candidates will have knowledge of or \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/mercor/jobs/cloud-engineer-fully-remote-upto-85-hr-9977749448",
    "title": "Cloud Engineer - Fully Remote | Upto $85/hr",
