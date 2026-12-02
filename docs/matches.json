@@ -1,6 +1,106 @@
 {
- "updated": "2026-12-02T03:35:30.307314+00:00",
+ "updated": "2026-12-02T11:46:55.797449+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/availity/jobs/application-support-engineer",
+   "title": "Application Support Engineer",
+   "company": "Availity",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/availity/jobs/application-support-engineer?utm_source=api",
+   "verdict": "GO",
+   "years": 2,
+   "salary": "",
+   "flags": [
+    "K8s preferred"
+   ],
+   "remote": true,
+   "posted": "2026-12-02T10:41:34+00:00",
+   "found": "2026-12-02T11:46:55.797449+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 84,
+   "skills": [
+    "Incident response",
+    "On-call",
+    "Root cause analysis",
+    "Grafana",
+    "Prometheus",
+    "Linux",
+    "SQL",
+    "Docker",
+    "AWS",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Kubernetes",
+    "Java",
+    "CS degree"
+   ],
+   "excerpt": "Qualifications: Experience & Education Associate degree in Computer Science or related field OR equivalent experience 2\u20135 years in application/production support (Tier 1/2) Experience supporting high-availability systems Technical Skills SQL and database knowledge (Oracle, PostgreSQL, MongoDB, etc.) Familiarity with Linux/Unix systems Understanding of programming concepts (Java, JavaScript, etc.) Experience with monitoring tools (Splunk, SolarWinds, New Relic) File transfer (FTP) experience Basic cloud knowledge (AWS, Azure, or GCP) Scripting/automation skills Other Skills Strong troubleshooting and analytical ability Ability to multitask and prioritize Strong written and verbal communication Proficiency in Microsoft Office Preferred Qualifications: Bachelor\u2019s degree in related field Experience with Docker/Kubernetes Experience with AWS tools (EC2, S3, IAM) Familiarity with Grafana, \u2026",
+   "workplace": "Remote"
+  },
+  {
+   "id": "hm:https://himalayas.app/companies/aecom/jobs/application-support-specialist-aecom-hunt",
+   "title": "Application Support Specialist - AECOM Hunt",
+   "company": "AECOM",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/aecom/jobs/application-support-specialist-aecom-hunt?utm_source=api",
+   "verdict": "GO",
+   "years": 2,
+   "salary": "$58,380.8\u2013$102,166.4/yr",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-02T09:56:39+00:00",
+   "found": "2026-12-02T11:46:55.797449+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 67,
+   "skills": [
+    "Root cause analysis",
+    "SQL"
+   ],
+   "gaps": [],
+   "excerpt": "Requirements: BA/BS in Information Technology, Business, Construction Management, or a related field + 2 years of relevaent experieince or demonstrated equivalency of experience and/or education. Preferred Qualifications: Experience supporting or administering a construction ERP platform \u2014 CMiC experience strongly preferred; comparable systems (Viewpoint, Procore Financials, Sage 300 CRE, or similar) considered. Working knowledge of SQL \u2014 ability to write queries, investigate data, and validate results in a relational database environment (Oracle or SQL Server). Familiarity with CMiC modules including Financials, Job Costing, Project Management, and/or Procurement. Strong analytical and troubleshooting skills \u2014 ability to trace an issue from the user interface back to its data or configuration root cause. Demonstrated ability to work across technical and business stakeholders and \u2026",
+   "workplace": "Remote"
+  },
+  {
+   "id": "hm:https://himalayas.app/companies/first-gen-financial/jobs/devops-engineer",
+   "title": "DevOps Engineer",
+   "company": "First Gen Financial",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/first-gen-financial/jobs/devops-engineer?utm_source=api",
+   "verdict": "GO (warm channel only)",
+   "years": 4,
+   "salary": "$150,000\u2013$160,000/yr",
+   "flags": [
+    "K8s required?"
+   ],
+   "remote": true,
+   "posted": "2026-12-02T10:30:35+00:00",
+   "found": "2026-12-02T11:46:55.797449+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 73,
+   "skills": [
+    "Incident response",
+    "Runbooks",
+    "Prometheus",
+    "Terraform",
+    "Python",
+    "Bash",
+    "Jenkins",
+    "GitHub Actions",
+    "Docker",
+    "AWS",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Kubernetes",
+    "CS degree"
+   ],
+   "excerpt": "Qualifications Bachelor's degree in Computer Science, Information Technology, or a related field, or equivalent experience 4+ years of experience in DevOps, SecOps, site reliability, or a similar role Hands-on experience with a major cloud platform (AWS, Azure, or GCP) Experience with Infrastructure as Code (e.g., Terraform, CloudFormation) Experience with CI/CD tools (e.g., Jenkins, GitHub Actions, GitLab CI) Familiarity with containers and orchestration (e.g., Docker, Kubernetes) Strong knowledge of security best practices, including vulnerability management, network security, and IAM, plus hands-on experience maintaining SOC 2 and HIPAA compliance, including audit support and evidence collection Proficiency in scripting or programming (e.g., Python, Bash, PowerShell) Experience with monitoring and logging tools (e.g., Datadog, Splunk, Prometheus, ELK) Strong problem-solving, \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "gh:andurilindustries:5312712007",
    "title": "Technical Operations Engineer, Middle East",
