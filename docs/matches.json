@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-03T21:06:08.299382+00:00",
+ "updated": "2026-12-03T21:35:58.857234+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/humana/jobs/site-reliability-engineer-2967820330",
+   "title": "Site Reliability Engineer",
+   "company": "Humana",
+   "location": "Remote - anywhere",
+   "url": "https://himalayas.app/companies/humana/jobs/site-reliability-engineer-2967820330?utm_source=api",
+   "verdict": "GO",
+   "years": 1,
+   "salary": "$80,900\u2013$110,300/yr",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-03T20:52:02+00:00",
+   "found": "2026-12-03T21:35:58.857234+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 69,
+   "skills": [
+    "Incident response",
+    "SQL",
+    "Python",
+    "Monitoring"
+   ],
+   "gaps": [
+    "CS degree"
+   ],
+   "excerpt": "requirements and operational use cases. Translate operational pain points and support team needs into practical product features and technical solutions. Collaborate with engineers, architects, and technical leads to deliver assigned stories, tasks, and enhancements in an agile environment. Support deployment, monitoring, reliability, and continuous improvement of products in production. Contribute to coding standards, testing practices, documentation, and operational readiness for developed solutions. Identify opportunities for automation, self-service, and intelligent tooling across support and reliability workflows. Follow enterprise architecture, security, compliance, and software development standards. Use your skills to make an impact Required Qualifications Bachelor\u2019s degree in Computer Science, Engineering, Information Technology, or related field, or equivalent practical \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/pantheon/jobs/analista-sre-jr",
    "title": "Analista SRE JR",
