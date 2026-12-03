@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-03T21:35:58.857234+00:00",
+ "updated": "2026-12-03T22:05:39.458447+00:00",
  "jobs": [
+  {
+   "id": "ab:benchling:409d13ad-3572-45c2-92a4-b8c71d12d358",
+   "title": "Product Support Analyst ",
+   "company": "Benchling",
+   "location": "San Francisco, CA",
+   "url": "https://jobs.ashbyhq.com/benchling/409d13ad-3572-45c2-92a4-b8c71d12d358",
+   "verdict": "MAYBE (years not stated)",
+   "years": null,
+   "salary": "$73K \u2013 $90K \u2022 Offers Equity",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-03T21:40:19.391000+00:00",
+   "found": "2026-12-03T22:05:39.458447+00:00",
+   "favorite": false,
+   "source": "ab",
+   "fit": 57,
+   "skills": [
+    "Incident response",
+    "On-call"
+   ],
+   "gaps": [],
+   "excerpt": "QUALIFICATIONS\n\n - BS or M.Sc http://M.Sc. in Biology, Molecular Biology, Biochemistry, Genetics, Bioengineering,  Bioinformatics, or similar life science field, required. This role is a great fit for recent graduates.\n\n - Experience in a lab or research setting. You empathize with scientists and can quickly understand complicated scientific concepts.\n\n - Experience in a customer focused role (job or internship).\n\n - Strong communication skills. You are an excellent verbal and written communicator. You can quickly evaluate a customer\u2019s question or concern, apply or source knowledge and provide an impactful solution or response.\n\n - Strong organization and time management skills. You have the skills to balance competing requests and can prioritize them effectively.\n\n - Empathy and Diplomacy. You always put customers first. You can empathize with our customers and provide solutions to \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/humana/jobs/site-reliability-engineer-2967820330",
    "title": "Site Reliability Engineer",
