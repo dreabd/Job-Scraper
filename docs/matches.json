@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-03T22:35:39.046720+00:00",
+ "updated": "2026-12-03T23:05:43.540470+00:00",
  "jobs": [
+  {
+   "id": "ab:iterable:a2ac2d86-9a21-47b6-aed6-dc189bb4c1ca",
+   "title": "Technical Support Engineer - Mobile",
+   "company": "Iterable",
+   "location": "REMOTE - US / Chicago, IL / Atlanta, GA / Austin, TX / Boston, MA / Denver, CO",
+   "url": "https://jobs.ashbyhq.com/iterable/a2ac2d86-9a21-47b6-aed6-dc189bb4c1ca",
+   "verdict": "GO",
+   "years": 1,
+   "salary": "$80K \u2013 $110K \u2022 Offers Equity \u2022 Offers Bonus \u2022 The listed salary range is the US annual cash compensation for this role and includes annual base salary and target variable pay (actual payout is subject to the percentage attainment of specific sales goals). The total compensation package also includes equity and a range of benefits, including medical, dental, vision, and financial. In addition, we offer perks such as generous stipends for health & fitness and learning & development.",
+   "flags": [
+    "contract?"
+   ],
+   "remote": true,
+   "posted": "2026-12-03T22:33:20.223000+00:00",
+   "found": "2026-12-03T23:05:43.540470+00:00",
+   "favorite": false,
+   "source": "ab",
+   "fit": 63,
+   "skills": [
+    "SQL",
+    "Python",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Java"
+   ],
+   "excerpt": "QUALIFICATIONS:\n\n - 1\u20133 years of experience in a technical support engineering, mobile support, or solutions engineering role.\n\n - Hands-on familiarity with mobile development ecosystems (iOS/Swift/Objective-C and/or Android/Kotlin/Java) and ability to read, build, or debug sample mobile apps using Xcode or Android Studio.\n\n - Strong understanding of mobile messaging concepts, including push notification services (APNs, FCM), device tokens, rich push payloads, deep linking, in-app messaging, and embedded messaging.\n\n - Strong understanding of REST APIs and debugging tools, including Charles Proxy, Proxyman, browser developer tools, Postman, or similar network inspection tools.\n\n - Familiarity with front-end web technologies (HTML, JavaScript, CSS) and troubleshooting web SDKs or web applications.\n\n - Proficiency in at least one scripting or programming language (e.g., Python, \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "ab:benchling:409d13ad-3572-45c2-92a4-b8c71d12d358",
    "title": "Product Support Analyst ",
