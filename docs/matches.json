@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-03T19:05:42.412418+00:00",
+ "updated": "2026-12-03T19:35:39.529098+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/pantheon/jobs/analista-sre-jr",
+   "title": "Analista SRE JR",
+   "company": "Pantheon",
+   "location": "Remote - anywhere",
+   "url": "https://himalayas.app/companies/pantheon/jobs/analista-sre-jr?utm_source=api",
+   "verdict": "MAYBE (years not stated)",
+   "years": null,
+   "salary": "",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-03T18:29:19+00:00",
+   "found": "2026-12-03T19:35:39.529098+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 63,
+   "skills": [
+    "Grafana",
+    "Prometheus",
+    "Linux"
+   ],
+   "gaps": [],
+   "excerpt": "Analista SRE Jr Modalidade: CLT \u2013 100% remoto Per\u00edodo de aloca\u00e7\u00e3o: 5 a 11 meses Responsabilidades Administra\u00e7\u00e3o e manuten\u00e7\u00e3o de servidores Linux, com foco em estabilidade e seguran\u00e7a do ambiente. Apoio na sustenta\u00e7\u00e3o de aplica\u00e7\u00f5es executadas em servidores Weblogic e Tomcat. Atua\u00e7\u00e3o em atividades relacionadas a pr\u00e1ticas DevOps e suporte \u00e0 opera\u00e7\u00e3o de ambientes produtivos. Acompanhamento de m\u00e9tricas, monitoramento de ambientes e an\u00e1lise de logs utilizando ferramentas como Prometheus e Grafana. Suporte na gest\u00e3o de infraestrutura virtualizada utilizando VMware. Apoio na automa\u00e7\u00e3o de rotinas operacionais e de configura\u00e7\u00e3o utilizando Ansible. Atua\u00e7\u00e3o no suporte \u00e0 opera\u00e7\u00e3o e melhoria cont\u00ednua dos ambientes, garantindo disponibilidade e desempenho das aplica\u00e7\u00f5es. Requisitos Experi\u00eancia com administra\u00e7\u00e3o de servidores Linux. Conhecimento em servidores de aplica\u00e7\u00e3o Weblogic e Tomcat. Viv\u00eancia \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/jump/jobs/devops",
    "title": "DevOps",
