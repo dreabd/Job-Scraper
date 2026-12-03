@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-03T15:06:02.880318+00:00",
+ "updated": "2026-12-03T15:35:44.771814+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/jump/jobs/devops",
+   "title": "DevOps",
+   "company": "Jump",
+   "location": "Remote - anywhere",
+   "url": "https://himalayas.app/companies/jump/jobs/devops?utm_source=api",
+   "verdict": "MAYBE (years not stated)",
+   "years": null,
+   "salary": "",
+   "flags": [
+    "K8s required?"
+   ],
+   "remote": true,
+   "posted": "2026-12-03T14:32:52+00:00",
+   "found": "2026-12-03T15:35:44.771814+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 82,
+   "skills": [
+    "Incident response",
+    "Root cause analysis",
+    "Grafana",
+    "Prometheus",
+    "Linux",
+    "SQL",
+    "Python",
+    "Bash",
+    "Docker"
+   ],
+   "gaps": [
+    "Kubernetes"
+   ],
+   "excerpt": "Senioridade: Pleno Breve Resumo do Projeto: DevOps \u2013 Sustenta\u00e7\u00e3o Descri\u00e7\u00e3o das Principais Atividades e Reponsabilidades: Atuar na sustenta\u00e7\u00e3o e estabilidade de aplica\u00e7\u00f5es e ambientes DEV/HML/PRD. Atuar na an\u00e1lise e resolu\u00e7\u00e3o de incidentes em produ\u00e7\u00e3o. Criar, manter e evoluir pipelines de CI/CD. Automatizar processos de build, deploy, valida\u00e7\u00e3o e rollback. Administrar e realizar troubleshooting de ambientes Linux e Docker. Analisar logs, performance, disponibilidade e falhas de aplica\u00e7\u00f5es. Apoiar desenvolvedores em troubleshooting e an\u00e1lise de causa raiz (RCA). Manter documenta\u00e7\u00e3o t\u00e9cnica e procedimentos de sustenta\u00e7\u00e3o. Descri\u00e7\u00e3o Perfil T\u00e9cnico: Azure DevOps: Azure Repos, Pipelines, YAML, CI/CD e gest\u00e3o de ambientes. Docker: Dockerfile, Docker Compose, containers, volumes, redes e logs. Linux: administra\u00e7\u00e3o, servi\u00e7os, logs, permiss\u00f5es, SSH e troubleshooting. PHP/Laravel: conhecimento \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/segura/jobs/global-support-engineer-senior",
    "title": "Global Support Engineer S\u00eanior",
