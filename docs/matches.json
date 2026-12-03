@@ -1,6 +1,71 @@
 {
- "updated": "2026-12-03T03:35:47.790513+00:00",
+ "updated": "2026-12-03T14:06:01.910547+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/segura/jobs/global-support-engineer-senior",
+   "title": "Global Support Engineer S\u00eanior",
+   "company": "Segura\u00ae",
+   "location": "Remote - anywhere",
+   "url": "https://himalayas.app/companies/segura/jobs/global-support-engineer-senior?utm_source=api",
+   "verdict": "GO",
+   "years": 2,
+   "salary": "",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-03T12:30:58+00:00",
+   "found": "2026-12-03T14:06:01.910547+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 66,
+   "skills": [
+    "Incident response",
+    "Linux",
+    "Docker"
+   ],
+   "gaps": [
+    "CS degree"
+   ],
+   "excerpt": "Requirements: Bachelor\u2019s degree (or equivalent experience) in Computer Science, IT, Engineering, or related fields Minimum 2 years of professional experience in technical support, infrastructure, or help desk roles Fluent English (written and spoken) \u2013 required for daily client interactions and internal work documentation Foundational understanding of Linux, Windows, TCP/IP networks, DNS, VPNs, and virtualization Demonstrated troubleshooting abilities including reading logs, analyzing configs, and debugging system errors Strong communication and problem-solving skills with accountability for support outcomes Nice to Have: Knowledge of PAM/IAM solutions (CyberArk, BeyondTrust, Delinea, etc.) Familiarity with access control concepts such as LDAP, AD, MFA, credential vaulting Some exposure to RESTful APIs, command-line scripting, or containerized environments IT certifications in support, \u2026",
+   "workplace": "Remote"
+  },
+  {
+   "id": "hm:https://himalayas.app/companies/enjoei/jobs/sre-pleno",
+   "title": "sre pleno",
+   "company": "Enjoei",
+   "location": "Remote - anywhere",
+   "url": "https://himalayas.app/companies/enjoei/jobs/sre-pleno?utm_source=api",
+   "verdict": "MAYBE (years not stated)",
+   "years": null,
+   "salary": "",
+   "flags": [
+    "K8s required?"
+   ],
+   "remote": true,
+   "posted": "2026-12-03T12:19:20+00:00",
+   "found": "2026-12-03T14:06:01.910547+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 77,
+   "skills": [
+    "LLM / AI tools",
+    "Incident response",
+    "On-call",
+    "Runbooks",
+    "Terraform",
+    "Linux",
+    "Python",
+    "Bash",
+    "GitHub Actions",
+    "Docker",
+    "AWS"
+   ],
+   "gaps": [
+    "Kubernetes",
+    "Go"
+   ],
+   "excerpt": "sua miss\u00e3o: como pessoa engenheira de sre pleno, sua miss\u00e3o ser\u00e1 projetar, construir e manter a infraestrutura escal\u00e1vel, resiliente e segura que sustenta nosso marketplace. voc\u00ea aplicar\u00e1 princ\u00edpios de engenharia de software para resolver problemas operacionais complexos, automatizando processos para reduzir o trabalho manual repetitivo (toil), evoluindo nossa plataforma e garantindo disponibilidade, performance, seguran\u00e7a e efici\u00eancia de custos. responsabilidades e atribui\u00e7\u00f5es: confiabilidade e performance desenvolver solu\u00e7\u00f5es para garantir disponibilidade, performance e cumprimento dos objetivos de n\u00edvel de servi\u00e7o (SLOs) dos sistemas. realizar planejamento de capacidade (capacity planning) e preparar a infraestrutura para picos de tr\u00e1fego. projetar e evoluir arquiteturas resilientes, considerando redund\u00e2ncia, failover e degrada\u00e7\u00e3o graciosa. investigar problemas de performance e \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/carolinas-pathology-group/jobs/systems-administrator",
    "title": "Systems Administrator",
