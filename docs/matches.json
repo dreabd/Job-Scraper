@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-03T02:35:34.760312+00:00",
+ "updated": "2026-12-03T03:05:50.952571+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/carolinas-pathology-group/jobs/systems-administrator",
+   "title": "Systems Administrator",
+   "company": "Carolinas Pathology Group",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/carolinas-pathology-group/jobs/systems-administrator?utm_source=api",
+   "verdict": "GO",
+   "years": 2,
+   "salary": "",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-03T02:28:02+00:00",
+   "found": "2026-12-03T03:05:50.952571+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 64,
+   "skills": [
+    "Linux",
+    "Monitoring"
+   ],
+   "gaps": [],
+   "excerpt": "Requirements Educational/Training Requirements: Bachelor\u2019s Degree in Information Technology (Required) Licensing Requirements: Microsoft Certified (Preferred) Experience Requirements: Strong troubleshooting and problem-solving abilities. 2-4 years of previous work experience in a systems administrator role (Required) Experience in a healthcare/laboratory setting (Preferred) Knowledge of Windows 10/Windows 11 (Required) Knowledge of Microsoft Windows Server 2012, 2016, 2019, 2022 and Linux (Required) Knowledge of VMware and Microsoft Hyper-V (Required) Knowledge of Active Directory (Required) Familiarity with network protocols and network topology (Required) Knowledge of administering Microsoft 365 and Azure cloud environments (Required) Competence with common applications such as word processing and spreadsheet applications (MS Office 365) (Required) Knowledge of Firewall/VPN basics \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/availity/jobs/application-support-engineer",
    "title": "Application Support Engineer",
