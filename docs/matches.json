@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-04T19:05:34.441170+00:00",
+ "updated": "2026-12-04T19:35:51.113972+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/trilogy-innovations/jobs/devops-ansible-engineer",
+   "title": "DevOps/Ansible Engineer",
+   "company": "Trilogy Innovations",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/trilogy-innovations/jobs/devops-ansible-engineer?utm_source=api",
+   "verdict": "GO",
+   "years": 2,
+   "salary": "$150,000\u2013$155,000/yr",
+   "flags": [
+    "clearance",
+    "K8s required?"
+   ],
+   "remote": true,
+   "posted": "2026-12-04T18:54:27+00:00",
+   "found": "2026-12-04T19:35:51.113972+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 68,
+   "skills": [
+    "Grafana",
+    "Prometheus",
+    "Linux",
+    "SQL",
+    "Python",
+    "Jenkins",
+    "Docker",
+    "AWS",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Kubernetes",
+    "Java",
+    "Security clearance",
+    "CS degree"
+   ],
+   "excerpt": "Who you are Trilogy Innovations is seeking a Senior DevOps/Ansible Engineer to own automation and delivery across Red Hat Enterprise Linux (RHEL) and Kubernetes/OpenShift environments. You are the team's go-to expert for Red Hat Ansible Automation Platform (AAP), and you build the CI/CD and GitOps pipelines that get containerized, cloud-native services into production. You design reusable Ansible roles and collections, automate compliance and day-2 operations, and keep clusters and microservices healthy. You work well in Agile teams, mentor other engineers, and raise the automation practice of everyone around you. An active Secret clearance is required. What you will do: Automation strategy and platform engineering Lead Ansible automation strategy across infrastructure, configuration management, security remediation and application deployment. Build, document and maintain reusable \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "ab:iterable:a2ac2d86-9a21-47b6-aed6-dc189bb4c1ca",
    "title": "Technical Support Engineer - Mobile",
