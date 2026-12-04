@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-04T23:05:53.985242+00:00",
+ "updated": "2026-12-04T23:35:46.728209+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/crowdstrike/jobs/engineer-ii-site-reliability-kubernetes-remote-cst",
+   "title": "Engineer II - Site Reliability, Kubernetes (Remote, CST)",
+   "company": "Crowdstrike",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/crowdstrike/jobs/engineer-ii-site-reliability-kubernetes-remote-cst?utm_source=api",
+   "verdict": "GO",
+   "years": 2,
+   "salary": "$100,000\u2013$150,000/yr",
+   "flags": [
+    "clearance",
+    "K8s required?"
+   ],
+   "remote": true,
+   "posted": "2026-12-04T22:19:54+00:00",
+   "found": "2026-12-04T23:35:46.728209+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 73,
+   "skills": [
+    "LLM / AI tools",
+    "Incident response",
+    "On-call",
+    "Runbooks",
+    "Grafana",
+    "Prometheus",
+    "Terraform",
+    "Linux",
+    "Python",
+    "AWS"
+   ],
+   "gaps": [
+    "Kubernetes",
+    "Go",
+    "Security clearance",
+    "CS degree"
+   ],
+   "excerpt": "What You'll Need: Must be eligible for CJIS clearance, which requires U.S. citizenship or Green Card/permanent resident status 3+ years in infrastructure, systems, or platform engineering, with at least 2 years running Kubernetes in production Working knowledge of Kubernetes workloads, services, networking, ingress, DNS, storage, and RBAC, and how to troubleshoot them with kubectl and logs Strong Linux administration and troubleshooting skills Experience with Prometheus, Alertmanager, and Grafana Programming or scripting experience in Go or Python, and an interest in writing more Go Experience with at least one of AWS, GCP, or OCI Experience wi th Ansible, Terraform, Helm, or similar tools, and with git Willingness to be on call Experience using AI tools in your engineering work Bonus Points: Thanos experience Experience with Kubernetes add-ons such as CoreDNS, ingress controllers, CNI \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/trilogy-innovations/jobs/devops-ansible-engineer",
    "title": "DevOps/Ansible Engineer",
