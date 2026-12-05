@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-05T00:35:33.518504+00:00",
+ "updated": "2026-12-05T01:05:51.207337+00:00",
  "jobs": [
+  {
+   "id": "gh:andurilindustries:5317787007",
+   "title": "Technical Operations Field Engineer, Air Defense ",
+   "company": "Anduril",
+   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5317787007?gh_jid=5317787007",
+   "verdict": "GO (warm channel only)",
+   "years": 3,
+   "salary": "$113,000",
+   "flags": [
+    "clearance"
+   ],
+   "remote": false,
+   "posted": "2026-12-04T20:00:24-05:00",
+   "found": "2026-12-05T01:05:51.207337+00:00",
+   "favorite": false,
+   "source": "gh",
+   "fit": 44,
+   "skills": [
+    "Incident response",
+    "Root cause analysis",
+    "Linux"
+   ],
+   "gaps": [
+    "Security clearance",
+    "CS degree"
+   ],
+   "excerpt": "requirements Incident response root-cause analyses (RCAs) for defense systems in the field Conduct post-incident reviews and implement preventive measures Maintain up-to-date documentation REQUIRED QUALIFICATIONS 3+ years of experience of strong problem solving in unstructured environments at the interface of hardware, software, and networking. Ability to climb towers to install, maintain, and repair sensor equipment and components including cameras, radars, and Pan Tilt Units (PTU). Strong mechanical aptitude to troubleshoot and repair critical site infrastructure including generators, solar power systems, and hydraulic systems. Experience performing preventative maintenance on tower structure components including guy wires, anchors, lightning protection systems and other structural elements to ensure structural integrity and safety. Ability to meet health and medical requirements in \u2026",
+   "workplace": "Hybrid"
+  },
+  {
+   "id": "gh:andurilindustries:5316583007",
+   "title": "Technical Operations Engineer, Air Defense (FDE) (Maritime)",
+   "company": "Anduril",
+   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5316583007?gh_jid=5316583007",
+   "verdict": "GO (warm channel only)",
+   "years": 3,
+   "salary": "$113,000",
+   "flags": [
+    "clearance"
+   ],
+   "remote": false,
+   "posted": "2026-12-04T19:48:42-05:00",
+   "found": "2026-12-05T01:05:51.207337+00:00",
+   "favorite": false,
+   "source": "gh",
+   "fit": 44,
+   "skills": [
+    "Incident response",
+    "Root cause analysis",
+    "Linux"
+   ],
+   "gaps": [
+    "Security clearance",
+    "CS degree"
+   ],
+   "excerpt": "requirements Incident response root-cause analyses (RCAs) for defense systems in the field Conduct post-incident reviews and implement preventive measures Maintain up-to-date documentation REQUIRED QUALIFICATIONS 3+ years of experience of strong problem solving in unstructured environments at the interface of hardware, software, and networking. Ability to climb towers to install, maintain, and repair sensor equipment and components including cameras, radars, and Pan Tilt Units (PTU). Strong mechanical aptitude to troubleshoot and repair critical site infrastructure including generators, solar power systems, and hydraulic systems. Experience performing preventative maintenance on tower structure components including guy wires, anchors, lightning protection systems and other structural elements to ensure structural integrity and safety. Ability to meet health and medical requirements in \u2026",
+   "workplace": "Hybrid"
+  },
   {
    "id": "hm:https://himalayas.app/companies/crowdstrike/jobs/engineer-ii-site-reliability-kubernetes-remote-cst",
    "title": "Engineer II - Site Reliability, Kubernetes (Remote, CST)",
