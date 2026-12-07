@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-07T18:36:00.142276+00:00",
+ "updated": "2026-12-07T19:05:57.764939+00:00",
  "jobs": [
+  {
+   "id": "gh:circleci:8950379002",
+   "title": "Support Engineer",
+   "company": "CircleCI",
+   "location": "Remote; Remote United States",
+   "url": "http://www.circleci.com/careers/jobs/8950379002/?gh_jid=8950379002",
+   "verdict": "MAYBE (years not stated)",
+   "years": null,
+   "salary": "$68,000",
+   "flags": [
+    "K8s required?"
+   ],
+   "remote": true,
+   "posted": "2026-12-07T13:49:06-05:00",
+   "found": "2026-12-07T19:05:57.764939+00:00",
+   "favorite": false,
+   "source": "gh",
+   "fit": 76,
+   "skills": [
+    "LLM / AI tools",
+    "Incident response",
+    "On-call",
+    "Terraform",
+    "Linux",
+    "Docker",
+    "AWS",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Kubernetes"
+   ],
+   "excerpt": "You have built or tested AI agents or workflows.&nbsp; Experience finding the cause of problems in cloud or distributed systems. You read logs to trace what went wrong. Hands-on experience with Docker and Kubernetes. You have used tools like kubectl to find why an application or cluster is failing. Experience supporting self-hosted or on-premises software. You have used tools like Helm and support bundles to find why an installation is failing. Hands-on experience with build, test, and deploy automation. You have written automated tests and set up a CI/CD pipeline for a project. Knowledge of iOS application testing and code signing. Working knowledge of CI/CD, Git, and the Linux command line. You can write scripts to reproduce problems. Knowledge of networking and security basics. Experience troubleshooting single sign-on (SSO), OAuth, and access controls. You have worked with identity \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/delan-associates/jobs/murex-mx-3-production-support-analyst-front-office-equity-derivatives",
    "title": "Murex MX.3 Production Support Analyst \u2014 Front Office (Equity Derivatives)",
