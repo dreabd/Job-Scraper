@@ -1,6 +1,67 @@
 {
- "updated": "2026-12-07T17:06:08.112824+00:00",
+ "updated": "2026-12-07T17:35:59.545104+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/delan-associates/jobs/murex-mx-3-production-support-analyst-front-office-equity-derivatives",
+   "title": "Murex MX.3 Production Support Analyst \u2014 Front Office (Equity Derivatives)",
+   "company": "Delan Associates",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/delan-associates/jobs/murex-mx-3-production-support-analyst-front-office-equity-derivatives?utm_source=api",
+   "verdict": "GO (warm channel only)",
+   "years": 3,
+   "salary": "",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-07T16:53:10+00:00",
+   "found": "2026-12-07T17:35:59.545104+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 82,
+   "skills": [
+    "Incident response",
+    "Root cause analysis",
+    "Runbooks",
+    "Trading systems",
+    "Linux",
+    "SQL",
+    "Python",
+    "Monitoring"
+   ],
+   "gaps": [],
+   "excerpt": "Requirements: Strong hands-on experience supporting Murex MX.3 in a production environment Knowledge of Murex modules including eTradepad, Pricing, Simulation, Livebook, and Workflow Experience with market data components such as MDCS, RTBS, MDRS, and MDIT Strong Murex log analysis, performance troubleshooting, and Unix/Linux-based support skills Scripting experience in Python and/or Unix shell Good understanding of Murex orchestration, services, process flows, and EOD job troubleshooting SQL knowledge across Sybase, SQL Server, or Oracle Understanding of Equity Derivatives products and Greeks Strong communication, analytical, and stakeholder management skills Overall 10+ years of IT experience. 5+ years of Front Office Trading Technology support experience 3+ years of Murex MX.3 support experience preferred Ability to work effectively in a high-pressure production support environment \u2026",
+   "workplace": "Remote"
+  },
+  {
+   "id": "hm:https://himalayas.app/companies/coherence-os/jobs/infrastructure-engineer-equity-based",
+   "title": "Infrastructure Engineer (Equity-Based)",
+   "company": "Coherence OS",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/coherence-os/jobs/infrastructure-engineer-equity-based?utm_source=api",
+   "verdict": "MAYBE (years not stated)",
+   "years": null,
+   "salary": "",
+   "flags": [
+    "K8s required?"
+   ],
+   "remote": true,
+   "posted": "2026-12-07T16:53:15+00:00",
+   "found": "2026-12-07T17:35:59.545104+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 61,
+   "skills": [
+    "Grafana",
+    "Prometheus",
+    "Terraform",
+    "Docker",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Kubernetes"
+   ],
+   "excerpt": "Qualifications Experience with Kubernetes or container-based platforms . Experience with monitoring tools such as Prometheus, Grafana, or Datadog . Experience with serverless or cloud-native architectures . Originally posted on Himalayas",
+   "workplace": "Remote"
+  },
   {
    "id": "ab:owkin:44e6fc3e-513c-455c-b5f3-cc88fc565c02",
    "title": "Customer Support Engineer",
