@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-07T16:35:50.825507+00:00",
+ "updated": "2026-12-07T17:06:08.112824+00:00",
  "jobs": [
+  {
+   "id": "ab:owkin:44e6fc3e-513c-455c-b5f3-cc88fc565c02",
+   "title": "Customer Support Engineer",
+   "company": "Owkin",
+   "location": "United States",
+   "url": "https://jobs.ashbyhq.com/owkin/44e6fc3e-513c-455c-b5f3-cc88fc565c02",
+   "verdict": "MAYBE (years not stated)",
+   "years": null,
+   "salary": "",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-07T16:37:24.742000+00:00",
+   "found": "2026-12-07T17:06:08.112824+00:00",
+   "favorite": false,
+   "source": "ab",
+   "fit": 62,
+   "skills": [
+    "LLM / AI tools",
+    "Runbooks",
+    "SQL",
+    "Python"
+   ],
+   "gaps": [
+    "CS degree"
+   ],
+   "excerpt": "ABOUT YOU\n\nRequired qualifications / experience:\n\n - An engineering background: a degree in computer science, software engineering, bioinformatics or a similar field, or equivalent hands-on experience\n\n - Proven professional experience in technical support, support engineering, support operations or solutions engineering, with enterprise customers under SLAs\n\n - Experience running a support queue: escalations, service quality and reporting\n\n - Able to investigate on your own: logs, REST APIs, SQL, Python or similar scripting, and the basics of SSO and cloud infrastructure\n\n - A track record of improving support workflows, tooling or knowledge bases, including hands-on work with LLMs and agents\n\n - You use support data to find bottlenecks and choose what to fix first\n\n - Comfortable supporting a product that changes fast: you learn new features quickly, and you can work out an answer \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "gh:andurilindustries:5317787007",
    "title": "Technical Operations Field Engineer, Air Defense ",
