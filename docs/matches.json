@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-08T17:06:00.752921+00:00",
+ "updated": "2026-12-08T17:35:55.039576+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/rapinno-tech/jobs/devops-engineer-level-2-1297248725",
+   "title": "DevOps Engineer Level 2",
+   "company": "Rapinno Tech",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/rapinno-tech/jobs/devops-engineer-level-2-1297248725?utm_source=api",
+   "verdict": "GO (warm channel only)",
+   "years": 3,
+   "salary": "",
+   "flags": [
+    "contract?"
+   ],
+   "remote": true,
+   "posted": "2026-12-08T17:04:05+00:00",
+   "found": "2026-12-08T17:35:55.039576+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 61,
+   "skills": [
+    "Terraform",
+    "SQL",
+    "Python",
+    "Bash",
+    "GitHub Actions"
+   ],
+   "gaps": [],
+   "excerpt": "DevOps Engineer Level 2 JOB-6879 | Program Location: BTC-Blue Ash, OH (Remote) Duration : 6 Months Note to Vendors Remote candidates will be considered This will be a 612-month contract Pre-screen consists of 4 video questions pertaining to candidate's experience and knowledge in the field and will take 10-15 min to complete Job Description Kroger Application Platform(KAP) is an initiative to develop common development toolset/framework for an application team to quickly get started on their Cloud journey. As part of KAP Data track, we are looking for DevOps engineers to help us with automating and building scripts to provision infrastructure for Azure data platform services. What are the top 3 must have skills that these candidates need to have to be considered?: 1. At least one configuration deployment tool (Terraform, Ansible or Chef) 2. Experience architecting cloud native CI/CD \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "gh:circleci:8950379002",
    "title": "Support Engineer",
