@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-09T22:05:54.715685+00:00",
+ "updated": "2026-12-09T22:35:45.075849+00:00",
  "jobs": [
+  {
+   "id": "gh:coinbase:8460910",
+   "title": "Site Reliability Engineer",
+   "company": "Coinbase",
+   "location": "Remote - USA",
+   "url": "https://www.coinbase.com/careers/positions/8460910?gh_jid=8460910",
+   "verdict": "GO (warm channel only)",
+   "years": 3,
+   "salary": "$152,405",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-09T17:24:58-05:00",
+   "found": "2026-12-09T22:35:45.075849+00:00",
+   "favorite": false,
+   "source": "gh",
+   "fit": 73,
+   "skills": [
+    "Incident response",
+    "On-call",
+    "Root cause analysis",
+    "Runbooks",
+    "Terraform",
+    "Python",
+    "Docker",
+    "AWS",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Go",
+    "Java"
+   ],
+   "excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complacency. It\u2019s a place to be pushed past your perceived limits and do the best work of your career. If you\u2019re ready to build the future of finance with a championship team who refuse to settle for \u201cgood enough,\u201d you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. We are looking for a Site Reliability Engineer (SRE) to join the IT Corporate Engineering team to build and maintain the tooling to secure and manage our fleet across multiple \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/circleci/jobs/support-engineer-2848862201",
    "title": "Support Engineer",
