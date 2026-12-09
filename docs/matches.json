@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-09T03:35:39.473378+00:00",
+ "updated": "2026-12-09T10:13:46.982459+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/rew-technology/jobs/middle-devops-engineer-gcp-migration-7755615562",
+   "title": "Middle DevOps Engineer (GCP Migration)",
+   "company": "REW Technology",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/rew-technology/jobs/middle-devops-engineer-gcp-migration-7755615562?utm_source=api",
+   "verdict": "MAYBE (years not stated)",
+   "years": null,
+   "salary": "",
+   "flags": [
+    "K8s required?"
+   ],
+   "remote": true,
+   "posted": "2026-12-09T07:50:00+00:00",
+   "found": "2026-12-09T10:13:46.982459+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 67,
+   "skills": [
+    "Runbooks",
+    "Terraform",
+    "Linux",
+    "Python",
+    "Bash",
+    "Docker",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Kubernetes"
+   ],
+   "excerpt": "We are looking for experienced, hands-on DevOps Engineers based in the US to support application and workload migrations to Google Cloud Platform (GCP) for a major U.S. telecom client. You will work with a distributed team to implement infrastructure, automation, CI/CD and deployment tasks defined by the client\u2019s engineering and migration leads. This is a delivery-oriented engineering position suited to a strong mid-level DevOps Engineer who can independently complete assigned tasks, troubleshoot deployment issues and collaborate effectively with senior engineers and U.S.-based stakeholders. Technology Environment Google Cloud Platform application environments and core cloud services. Terraform or client-approved infrastructure-as-code and configuration automation tools. CI/CD pipelines, Git, artifact handling and automated build and deployment processes. Linux, Docker, Kubernetes/GKE \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/mercor/jobs/devops-engineer-ai-model-evaluator-4622725507",
    "title": "DevOps Engineer - AI Model Evaluator",
