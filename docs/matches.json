@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-09T15:06:01.447666+00:00",
+ "updated": "2026-12-09T15:35:34.709303+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/11-11-systems/jobs/cloud-engineer-i",
+   "title": "Cloud Engineer I",
+   "company": "11:11 Systems",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/11-11-systems/jobs/cloud-engineer-i?utm_source=api",
+   "verdict": "GO",
+   "years": 1,
+   "salary": "",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-09T13:58:11+00:00",
+   "found": "2026-12-09T15:35:34.709303+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 70,
+   "skills": [
+    "Incident response",
+    "On-call",
+    "AWS"
+   ],
+   "gaps": [],
+   "excerpt": "Qualifications: High school diploma and 1+ years recent experience as a technical, hands-on, external customer facing support engineer with active listening skills. Solid understanding of and experience with virtualization technologies, such as VMware, OpenStack, AWS, etc. Excellent investigative skills and written and verbal communication skills to effectively and efficiently document client issues. High energy, positive attitude with a desire for technical and professional growth. Detail and goal-oriented with demonstrated technical knowledge and consultative skills Ability to pursue positive outcomes for assigned tasks independently while managing multiple issues simultaneously Strong time management and decision-making skills in conjunction with adaptability and accountability for both. Understanding of cloud-based infrastructure services, such as BaaS, IaaS and DRaaS. Must be \u2026",
+   "workplace": "Remote"
+  },
+  {
+   "id": "hm:https://himalayas.app/companies/partnerize/jobs/site-reliability-engineer-remote-us-eastern-time",
+   "title": "Site Reliability Engineer (Remote - US, Eastern Time)",
+   "company": "Partnerize",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/partnerize/jobs/site-reliability-engineer-remote-us-eastern-time?utm_source=api",
+   "verdict": "MAYBE (years not stated)",
+   "years": null,
+   "salary": "$105,000\u2013$115,000/yr",
+   "flags": [
+    "K8s required?"
+   ],
+   "remote": true,
+   "posted": "2026-12-09T13:55:27+00:00",
+   "found": "2026-12-09T15:35:34.709303+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 82,
+   "skills": [
+    "Incident response",
+    "On-call",
+    "Grafana",
+    "Prometheus",
+    "Terraform",
+    "Puppet",
+    "Linux",
+    "SQL",
+    "Python",
+    "Bash",
+    "Docker",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Kubernetes"
+   ],
+   "excerpt": "requirements above. We know that skills evolve over time, so if you have a keen appetite to learn and evolve alongside us over time, come join our team! Benefits & Perks Location: Fully remote, United States. You'll need to be based in, and work core hours aligned to, the US Eastern Time zone , to collaborate closely with our engineering squads. Salary: $105,000 \u2013 $115,000 base, depending on experience Eligibility: You must have the right to work in the US. Flexible Time Off Policy \u2013 Take the time you need Enhanced parental leave (16 weeks for birth parent, 8 weeks for non-birth parent at full pay) and $100 bonus after the birth of your child Regular company events and activities Robust Company Sponsored Health & Welfare Benefits 401k Plan \u2013 4% employee match Enhanced Wellness Program including access to EAP and Wellness Coaching Our Commitment to Diversity & Inclusion We are committed \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/rew-technology/jobs/middle-devops-engineer-gcp-migration-7755615562",
    "title": "Middle DevOps Engineer (GCP Migration)",
