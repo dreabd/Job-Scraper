@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-09T21:05:42.788033+00:00",
+ "updated": "2026-12-09T21:35:36.290088+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/circleci/jobs/support-engineer-2848862201",
+   "title": "Support Engineer",
+   "company": "CircleCI",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/circleci/jobs/support-engineer-2848862201?utm_source=api",
+   "verdict": "MAYBE (years not stated)",
+   "years": null,
+   "salary": "$68,000\u2013$92,250/yr",
+   "flags": [
+    "K8s required?"
+   ],
+   "remote": true,
+   "posted": "2026-12-09T20:59:09+00:00",
+   "found": "2026-12-09T21:35:36.290088+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 76,
+   "skills": [
+    "LLM / AI tools",
+    "Incident response",
+    "On-call",
+    "Terraform",
+    "Linux",
+    "Docker",
+    "AWS",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Kubernetes"
+   ],
+   "excerpt": "You have built or tested AI agents or workflows. Experience finding the cause of problems in cloud or distributed systems. You read logs to trace what went wrong. Hands-on experience with Docker and Kubernetes. You have used tools like kubectl to find why an application or cluster is failing. Experience supporting self-hosted or on-premises software. You have used tools like Helm and support bundles to find why an installation is failing. Hands-on experience with build, test, and deploy automation. You have written automated tests and set up a CI/CD pipeline for a project. Knowledge of iOS application testing and code signing. Working knowledge of CI/CD, Git, and the Linux command line. You can write scripts to reproduce problems. Knowledge of networking and security basics. Experience troubleshooting single sign-on (SSO), OAuth, and access controls. You have worked with identity \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/11-11-systems/jobs/cloud-engineer-i",
    "title": "Cloud Engineer I",
