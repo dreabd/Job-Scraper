@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-09T23:35:47.042055+00:00",
+ "updated": "2026-12-10T00:05:53.218147+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/tensorpass/jobs/platform-engineer",
+   "title": "Platform Engineer",
+   "company": "TensorPass",
+   "location": "Remote - anywhere",
+   "url": "https://himalayas.app/companies/tensorpass/jobs/platform-engineer?utm_source=api",
+   "verdict": "MAYBE (years not stated)",
+   "years": null,
+   "salary": "",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-09T23:11:26+00:00",
+   "found": "2026-12-10T00:05:53.218147+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 63,
+   "skills": [
+    "Linux",
+    "SQL",
+    "Docker",
+    "Monitoring"
+   ],
+   "gaps": [],
+   "excerpt": "Who you are You have built and run an API in production with real traffic. You have shipped billing, metering or payments. You write TypeScript on Node.js. You know Linux servers, Docker and a CDN such as Cloudflare. Nice to have In app purchases on iOS or Android, on the server side. Experience with an AI gateway or a model router. SQLite or Postgres at scale. What we offer Ownership of a product that people pay for every month. Work across billing, AI providers and infrastructure. A small team that ships fast with coding agents. Hiring process A call with the founder, 30 minutes. A technical interview on a system you built and ran. A take home exercise of two hours at most: a metered API endpoint with its tests, from a written brief. Reference calls with two people you worked with. Originally posted on Himalayas",
+   "workplace": "Remote"
+  },
   {
    "id": "gh:coinbase:8460910",
    "title": "Site Reliability Engineer",
