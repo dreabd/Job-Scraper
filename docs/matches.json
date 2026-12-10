@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-10T19:06:14.747975+00:00",
+ "updated": "2026-12-10T19:35:49.217555+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/epiq/jobs/associate-platform-engineer-3118923009",
+   "title": "Associate Platform Engineer",
+   "company": "Epiq",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/epiq/jobs/associate-platform-engineer-3118923009?utm_source=api",
+   "verdict": "GO",
+   "years": 1,
+   "salary": "$65,000\u2013$75,000/yr",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-10T18:44:00+00:00",
+   "found": "2026-12-10T19:35:49.217555+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 66,
+   "skills": [
+    "Terraform",
+    "Python",
+    "Bash",
+    "AWS"
+   ],
+   "gaps": [
+    "CS degree"
+   ],
+   "excerpt": "who you are, and we respect life beyond work with flexibility that\u2019s recognized externally. Enabled by modern platforms and AI, you\u2019ll do the most meaningful work of your career and see your impact at scale. Job Description: Job Title: Associate Platform Engineer Location: Tampa, FL FLSA Status: Non-Exempt Job Description: The Associate Platform Engineer builds and maintains automation that supports Epiq 's cloud, network, and security operations. Working alongside senior engineers, they turn manual tasks into repeatable workflows and prototype solutions using AI coding assistants. The role suits an early-career engineer who is comfortable writing code and solving problems across cloud and infrastructure environments. Job Responsibilities: Writes and maintains automation scripts for cloud, network, and security tasks. Uses AI coding assistants to prototype, build, test, and debug \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/onesource-virtual/jobs/application-support-developer",
    "title": "Application Support Developer",
