@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-10T04:05:26.665595+00:00",
+ "updated": "2026-12-10T13:34:26.283933+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/onesource-virtual/jobs/application-support-developer",
+   "title": "Application Support Developer",
+   "company": "OneSource Virtual",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/onesource-virtual/jobs/application-support-developer?utm_source=api",
+   "verdict": "GO",
+   "years": 1,
+   "salary": "",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-10T12:57:35+00:00",
+   "found": "2026-12-10T13:34:26.283933+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 63,
+   "skills": [
+    "Root cause analysis",
+    "SQL"
+   ],
+   "gaps": [
+    "CS degree"
+   ],
+   "excerpt": "Qualifications and Experience Bachelor\u2019s degree in Computer Science, Information Technology, or a related field required. 1\u20132 years of experience in software development, application support, or a related technical role preferred. Proficiency constructing SQL queries of moderate complexity; experience with T-SQL and stored procedures. Solid understanding of object-oriented programming principles. Experience developing or consuming web services (SOAP, REST, JSON, XML). Genuine passion for technology and continuous learning. Preferred Skills Salesforce platform development or administration experience. Familiarity with Workday integration or reporting. Experience with issue tracking platforms such as Zendesk, Jira, or ServiceNow. Exposure to Azure DevOps or similar Agile project management tools. You are encouraged to learn and share ideas when you join the OneSource Virtual team. We \u2026",
+   "workplace": "Remote"
+  },
+  {
+   "id": "hm:https://himalayas.app/companies/office-practicum/jobs/devops-engineer",
+   "title": "DevOps Engineer",
+   "company": "Office Practicum",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/office-practicum/jobs/devops-engineer?utm_source=api",
+   "verdict": "GO (warm channel only)",
+   "years": 3,
+   "salary": "$120,000\u2013$130,000/yr",
+   "flags": [
+    "K8s preferred"
+   ],
+   "remote": true,
+   "posted": "2026-12-10T12:31:26+00:00",
+   "found": "2026-12-10T13:34:26.283933+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 73,
+   "skills": [
+    "Incident response",
+    "Root cause analysis",
+    "Prometheus",
+    "CloudWatch",
+    "Terraform",
+    "Linux",
+    "Python",
+    "Bash",
+    "Docker",
+    "AWS",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Kubernetes",
+    "CS degree"
+   ],
+   "excerpt": "requirements. Establish cloud architecture standards, reference architectures, and operational guardrails. DevOps, CI/CD & Automation Design, implement, and manage CI/CD pipelines using Git and GitLab across multiple environments. Oversee enterprise-scale Infrastructure as Code (IaC) programs using Terraform . Automate environment provisioning, configuration management, and release orchestration. Enable DevSecOps practices including automated testing, security scanning, and deployment approvals. Advanced Networking & Connectivity Design cloud networking architectures , including: VPC/VNET design and segmentation Hybrid connectivity (VPN, Direct Connect, ExpressRoute) Load balancing, WAFs, NAT, routing, and DNS Oversee network security architecture including: Firewalls, security groups, NSGs, zero-trust network segmentation, DDoS protection, traffic inspection, and secure ingress/egress \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/ontrac-solutions-inc/jobs/production-engineer-ic4",
    "title": "Production Engineer (IC4)",
