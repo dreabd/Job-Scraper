@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-10T21:05:31.127172+00:00",
+ "updated": "2026-12-10T21:35:42.644372+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/nemetschek/jobs/devops-engineer",
+   "title": "DevOps Engineer",
+   "company": "nemetschek",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/nemetschek/jobs/devops-engineer?utm_source=api",
+   "verdict": "GO",
+   "years": 2,
+   "salary": "$108,900\u2013$149,625/yr",
+   "flags": [
+    "K8s required?"
+   ],
+   "remote": true,
+   "posted": "2026-12-10T20:35:31+00:00",
+   "found": "2026-12-10T21:35:42.644372+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 87,
+   "skills": [
+    "Incident response",
+    "Root cause analysis",
+    "Grafana",
+    "Prometheus",
+    "CloudWatch",
+    "Terraform",
+    "Python",
+    "Bash",
+    "Jenkins",
+    "GitHub Actions",
+    "Docker",
+    "AWS",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Kubernetes",
+    "Go"
+   ],
+   "excerpt": "qualifications, experience, and business needs. Base pay is one component of our total rewards program, which may also include incentive compensation, bonuses, and a comprehensive benefits package. We encourage candidates to apply even if their experience does not align perfectly with every qualification. WHAT WE OFFER: People-focused culture that values collaboration, innovation, and continuous improvement. Competitive compensation and benefits package. Retirement savings program with employer contributions; Paid time off and company-recognized holidays. Health and well-being benefits, including medical, dental, and vision coverage. Resources for learning and development, including access to training and learning platforms. Opportunities for career growth and internal mobility. Employee assistance and well-being resources. Employee discounts and other optional perks. At Bluebeam, we \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/epiq/jobs/associate-platform-engineer-3118923009",
    "title": "Associate Platform Engineer",
