@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-11T15:05:58.524925+00:00",
+ "updated": "2026-12-11T15:35:54.229639+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/palo-alto-networks/jobs/devops-engineer-unit-42",
+   "title": "DevOps Engineer (Unit 42)",
+   "company": "Palo Alto Networks",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/palo-alto-networks/jobs/devops-engineer-unit-42?utm_source=api",
+   "verdict": "GO (warm channel only)",
+   "years": 3,
+   "salary": "$107,400\u2013$173,800/yr",
+   "flags": [
+    "K8s required?"
+   ],
+   "remote": true,
+   "posted": "2026-12-11T13:46:31+00:00",
+   "found": "2026-12-11T15:35:54.229639+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 69,
+   "skills": [
+    "On-call",
+    "Root cause analysis",
+    "Runbooks",
+    "Terraform",
+    "Linux",
+    "Python",
+    "Bash",
+    "GitHub Actions",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Kubernetes",
+    "Go"
+   ],
+   "excerpt": "Qualifications Required Qualifications Must be based in the United States for this fully remote position. US Citizenship is required due to business requirements. Minimum of 3 years of experience as a DevOps Engineer, SRE, or in a similar reliability-focused role. Bachelor's degree in a related field or equivalent practical experience. Strong hands-on experience with Google Cloud Platform (GCP) or an equivalent major cloud provider. Proven experience with Terraform, Kubernetes (GKE), and GitOps tooling such as Argo CD. Strong proficiency in Linux administration and a solid understanding of core networking fundamentals. Scripting or programming skills in Python, Go, Bash, PowerShell, or an equivalent language. Excellent communication skills with the ability to coordinate effectively across multiple global teams. Proven ability to quickly learn new technologies and successfully manage \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "gh:dropbox:8430037",
    "title": "Product Support Representative - DBX Agent Cloud",
