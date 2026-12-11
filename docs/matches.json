@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-11T14:35:33.547587+00:00",
+ "updated": "2026-12-11T15:05:58.524925+00:00",
  "jobs": [
+  {
+   "id": "gh:dropbox:8430037",
+   "title": "Product Support Representative - DBX Agent Cloud",
+   "company": "Dropbox",
+   "location": "Remote - Canada: Select locations; Remote - Mexico City, Mexico; Remote - US: Select locations",
+   "url": "https://jobs.dropbox.com/listing/8430037?gh_jid=8430037",
+   "verdict": "GO (warm channel only)",
+   "years": 3,
+   "salary": "$63,800",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-11T09:44:15-05:00",
+   "found": "2026-12-11T15:05:58.524925+00:00",
+   "favorite": false,
+   "source": "gh",
+   "fit": 58,
+   "skills": [
+    "LLM / AI tools",
+    "Incident response",
+    "Runbooks"
+   ],
+   "gaps": [],
+   "excerpt": "Requirements Proven 3+ years of e xperience in a customer-facing support role, with examples of resolving product questions or technical problems and following through on customer needs. Clear written and verbal communication, including the ability to ask useful questions, explain technical steps, and adapt guidance for different levels of customer experience. A methodical approach to troubleshooting: gather relevant information, follow documented steps, distinguish observations from assumptions, and recognize when specialist help is needed. Basic familiarity with web applications, cloud services, or APIs, including the ability to interpret error messages and learn how configuration and permissions affect product behavior. Ability to organize a support queue, maintain accurate records, and prioritize competing requests based on customer impact and established guidance. Good judgment in \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/nemetschek/jobs/devops-engineer",
    "title": "DevOps Engineer",
