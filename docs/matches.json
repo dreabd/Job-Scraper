@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-12T02:35:38.781827+00:00",
+ "updated": "2026-12-12T03:05:46.354701+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/alliant-insurance-services-inc/jobs/cloud-systems-administrator",
+   "title": "Cloud Systems Administrator",
+   "company": "Alliant Insurance Services, Inc.",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/alliant-insurance-services-inc/jobs/cloud-systems-administrator?utm_source=api",
+   "verdict": "MAYBE (years not stated)",
+   "years": null,
+   "salary": "$95,000\u2013$115,000/yr",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-12T02:21:45+00:00",
+   "found": "2026-12-12T03:05:46.354701+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 65,
+   "skills": [
+    "Incident response",
+    "Root cause analysis",
+    "Linux",
+    "AWS",
+    "Monitoring"
+   ],
+   "gaps": [
+    "CS degree"
+   ],
+   "excerpt": "requirements, configuration baselines). Review and approve changes for technical completeness, risk, and rollback readiness; coach others on change quality. Mentor Systems Administrator I/II staff through hands-on training, peer review, and troubleshooting guidance. Manage vendor support engagements for assigned platforms; coordinate escalations and track remediation to closure. Produce high-quality documentation and diagrams suitable for operational handoff and audit review. QUALIFICATIONS EDUCATION/EXPERIENCE Bachelor\u2019s degree in computer science, Information Technology, or a related field or equivalent experience. Five (5) or more years in Systems administration, including ownership of production systems and leading technical workstreams. Experience with hybrid environments (on-prem + cloud) and identity integration patterns. Familiarity with infrastructure-as-code concepts and \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/palo-alto-networks/jobs/devops-engineer-unit-42",
    "title": "DevOps Engineer (Unit 42)",
