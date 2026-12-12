@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-12T03:35:51.788733+00:00",
+ "updated": "2026-12-12T06:32:29.548355+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/simeio/jobs/l2-technical-support-engineer-ibm-isim",
+   "title": "L2 Technical Support Engineer - IBM ISIM",
+   "company": "Simeio",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/simeio/jobs/l2-technical-support-engineer-ibm-isim?utm_source=api",
+   "verdict": "GO (warm channel only)",
+   "years": 3,
+   "salary": "",
+   "flags": [
+    "clearance"
+   ],
+   "remote": true,
+   "posted": "2026-12-12T04:37:27+00:00",
+   "found": "2026-12-12T06:32:29.548355+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 65,
+   "skills": [
+    "Incident response",
+    "On-call",
+    "Root cause analysis",
+    "Runbooks",
+    "Linux",
+    "SQL",
+    "Python"
+   ],
+   "gaps": [
+    "Java",
+    "Security clearance"
+   ],
+   "excerpt": "Qualifications U.S. Citizenship required. Ability to successfully complete an extensive government background investigation and drug screening. 3+ years of technical support, IAM, or identity governance experience. Hands-on experience supporting IBM Security Identity Manager (ISIM) in production environments. Experience troubleshooting: Provisioning and deprovisioning failures Account reconciliation issues ISIM workflows and approval processes Directory integrations (LDAP/Active Directory) Application connectors and adapters Experience analyzing logs and troubleshooting Java-based enterprise applications. Familiarity with Linux/Unix and Windows environments. Strong customer support and incident management skills. Preferred Qualifications Experience with IBM Security Verify Governance (ISVG) or IBM Security Verify products. Knowledge of LDAP, Active Directory, JDBC, SQL, and REST/SOAP \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/alliant-insurance-services-inc/jobs/cloud-systems-administrator",
    "title": "Cloud Systems Administrator",
