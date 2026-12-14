@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-14T17:05:55.433034+00:00",
+ "updated": "2026-12-14T17:35:37.481618+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/veeva-systems/jobs/associate-devops-engineer",
+   "title": "Associate DevOps Engineer",
+   "company": "Veeva Systems",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/veeva-systems/jobs/associate-devops-engineer?utm_source=api",
+   "verdict": "GO",
+   "years": 1,
+   "salary": "$65,000\u2013$90,000/yr",
+   "flags": [
+    "K8s required?"
+   ],
+   "remote": true,
+   "posted": "2026-12-14T16:43:51+00:00",
+   "found": "2026-12-14T17:35:37.481618+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 77,
+   "skills": [
+    "Claude Code",
+    "Incident response",
+    "Terraform",
+    "Bash",
+    "AWS",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Kubernetes"
+   ],
+   "excerpt": "Requirements 1+ years hands-on experience with AWS and Kubernetes Working knowledge of GitLab CI/CD, including runner management and Bash scripting for deployment tasks Familiarity with GitOps practices (ArgoCD or similar) Exposure to Terraform or another infrastructure-as-code tool Strong communication skills and a customer-service mindset \u2014 you're supporting people, not just infrastructure Comfortable being accountable to other engineers who are blocked and waiting on you Nice to Have EKS/Kubernetes RBAC and IRSA experience Broader AWS fluency: Lambda, ALB, WAF, CloudFront, Secrets Manager, Route53, KMS, ECR Apache Airflow experience via MWAA Proficiency with Claude Code Exposure to compliance/security-baseline work Interviewing with Veeva We value your time and believe in a transparent hiring process. Here is the process you can expect. Follow the application process and submit your \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/digital-promise/jobs/systems-platform-engineer",
    "title": "Systems & Platform Engineer",
