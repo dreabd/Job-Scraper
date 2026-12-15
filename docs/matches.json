@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-15T15:35:43.753535+00:00",
+ "updated": "2026-12-15T16:06:00.335452+00:00",
  "jobs": [
+  {
+   "id": "ab:socure:15ab2eef-115f-405a-9cb8-cf2f5ed3339d",
+   "title": "IT Support Engineer",
+   "company": "Socure",
+   "location": "New York - Remote",
+   "url": "https://jobs.ashbyhq.com/socure/15ab2eef-115f-405a-9cb8-cf2f5ed3339d",
+   "verdict": "GO",
+   "years": 2,
+   "salary": "$85K \u2013 $120K \u2022 Offers Equity \u2022 Offers Bonus",
+   "flags": [
+    "remote\u2014check US/CA eligibility"
+   ],
+   "remote": true,
+   "posted": "2026-12-15T15:50:53.598000+00:00",
+   "found": "2026-12-15T16:06:00.335452+00:00",
+   "favorite": false,
+   "source": "ab",
+   "fit": 79,
+   "skills": [
+    "LLM / AI tools",
+    "Incident response",
+    "Root cause analysis",
+    "Python",
+    "Bash"
+   ],
+   "gaps": [],
+   "excerpt": "requirements.\n\n - Support collaboration tools. Troubleshoot Google Workspace, Slack, and Zoom for end users, including account, calendar, sharing, and meeting issues, and escalate platform-level problems with clear detail.\n\n - Run office technology. Maintain conference room AV (Zoom Rooms and similar), first-line Wi-Fi and wired network troubleshooting, and coordinate with other IT engineers on escalations.\n\n - Track assets. Keep hardware inventory accurate across the lifecycle, from procurement and deployment to return and disposal.\n\n - Improve the system. Write knowledge-base articles, spot recurring ticket patterns, and automate repetitive work with scripts or workflows. Propose root-cause fixes, not workarounds.\n\n\u00a0\n\n\nWHAT YOU BRING\n\n - 2-4 years of hands-on IT support experience in a corporate or SaaS environment.\n\n - Working proficiency in macOS and Windows troubleshooting, \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "gh:reddit:8486997",
    "title": "Machine Learning Platform Engineer",
