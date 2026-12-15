@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-15T21:05:47.268418+00:00",
+ "updated": "2026-12-15T21:35:39.344802+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/xperteez-technology/jobs/software-engineer-platform-engineering-remote-full-time",
+   "title": "Software Engineer, Platform Engineering, Remote- Full-time",
+   "company": "Xperteez Technology",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/xperteez-technology/jobs/software-engineer-platform-engineering-remote-full-time?utm_source=api",
+   "verdict": "GO (warm channel only)",
+   "years": 4,
+   "salary": "$200,000\u2013$300,000/yr",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-15T19:31:29+00:00",
+   "found": "2026-12-15T21:35:39.344802+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 61,
+   "skills": [
+    "Claude Code",
+    "SQL",
+    "AWS",
+    "Monitoring"
+   ],
+   "gaps": [],
+   "excerpt": "What We're Looking For: 4+ years of professional software engineering experience. Strong hands-on experience with JavaScript/TypeScript, React, and Node.js across the full stack. Experience as an early member of an engineering team, helping a startup grow and scale over time. A track record of building and scaling products in high-growth startup environments. AI-native mindset: You actively use AI coding tools (like Cursor, Claude Code, or similar) as part of your daily workflow and know how to get the most out of them. Experience taking products from idea to production and adapting systems as the business grows. Solid experience with PostgreSQL or similar relational databases. Experience with REST APIs, cloud platforms (AWS or similar), and modern backend architectures. Comfortable working with ambiguity, making decisions independently, and taking ownership of your work. A hands-on, \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "wd:crowdstrike:/job/USA---Remote/Cloud-Incident-Response-Consultant--Remote-_R31349",
    "title": "Cloud Incident Response Consultant (Remote)",
