@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-15T17:35:44.173393+00:00",
+ "updated": "2026-12-15T18:05:56.895182+00:00",
  "jobs": [
+  {
+   "id": "wd:crowdstrike:/job/USA---Remote/Cloud-Incident-Response-Consultant--Remote-_R31349",
+   "title": "Cloud Incident Response Consultant (Remote)",
+   "company": "CrowdStrike",
+   "location": "USA - Remote",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Cloud-Incident-Response-Consultant--Remote-_R31349",
+   "verdict": "MAYBE (years not stated)",
+   "years": null,
+   "salary": "$95,000 - $140,000",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-15T18:03:57.925897+00:00",
+   "found": "2026-12-15T18:05:56.895182+00:00",
+   "favorite": false,
+   "source": "wd",
+   "fit": 53,
+   "skills": [
+    "Incident response",
+    "Docker",
+    "AWS"
+   ],
+   "gaps": [
+    "CS degree"
+   ],
+   "excerpt": "you have an Incident Response or Information Security background that you\u2019re not fully utilizing? Are you capable of operating as an individual contributor? Are you an effective internal and customer-facing team leader? Do you love working around like-minded, smart people who you can learn from and mentor on a daily basis? What You'll Do: Perform forensic analysis on incident response engagements involving Azure, M365, AWS, or GCP data. Perform analysis on technical assessments looking for compromise or security misconfigurations in Azure, M365, AWS, or GCP. Deliver adversary simulation (purple team) exercises in Azure, M365, AWS and GCP. Support the production of high-quality written and verbal reports, presentations, recommendations, and findings to key stakeholders including customer management, regulators, and legal counsel. What You'll Need: Successful candidates will have \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "ab:socure:15ab2eef-115f-405a-9cb8-cf2f5ed3339d",
    "title": "IT Support Engineer",
