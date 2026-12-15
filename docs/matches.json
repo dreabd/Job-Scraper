@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-15T03:35:47.327716+00:00",
+ "updated": "2026-12-15T10:47:59.934667+00:00",
  "jobs": [
+  {
+   "id": "gh:reddit:8486997",
+   "title": "Machine Learning Platform Engineer",
+   "company": "Reddit",
+   "location": "Remote - United States",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8486997",
+   "verdict": "GO (warm channel only)",
+   "years": 3,
+   "salary": "$185,800",
+   "flags": [
+    "K8s required?",
+    "contract?"
+   ],
+   "remote": true,
+   "posted": "2026-12-15T02:29:32-05:00",
+   "found": "2026-12-15T10:47:59.934667+00:00",
+   "favorite": false,
+   "source": "gh",
+   "fit": 38,
+   "skills": [
+    "Python",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Kubernetes"
+   ],
+   "excerpt": "You Might Be: 3-4 years of experience in ML infrastructure Deep experience with cloud-based technologies for supporting an ML platform, including tools like Spark, iceberg, Kubernetes based control-plane architectures.&nbsp; Experience with large-scale batch and streaming data processing. Strong focus on scalability, reliability, performance, and ease of use. You are an undying advocate for platform users and have a deep intuition for the machine learning development lifecycle. Proficiency with the common programming languages and frameworks of ML, such as Python, PyTorch, Tensorflow, etc. Strong organizational &amp; communication skills Benefits: Comprehensive Healthcare Benefits and Income Replacement Programs 401k with Employer Match Global Benefit programs that fit your lifestyle, from workspace to professional development to caregiving support Family Planning Support \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/veeva-systems/jobs/associate-devops-engineer",
    "title": "Associate DevOps Engineer",
