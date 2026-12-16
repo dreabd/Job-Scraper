@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-16T23:05:45.677768+00:00",
+ "updated": "2026-12-16T23:35:48.691509+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/wilcore-technologies-inc/jobs/mid-level-application-support-engineer",
+   "title": "Mid-level Application Support Engineer",
+   "company": "Wilcore Technologies, Inc.",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/wilcore-technologies-inc/jobs/mid-level-application-support-engineer?utm_source=api",
+   "verdict": "MAYBE (years not stated)",
+   "years": null,
+   "salary": "",
+   "flags": [
+    "contract?"
+   ],
+   "remote": true,
+   "posted": "2026-12-16T22:41:50+00:00",
+   "found": "2026-12-16T23:35:48.691509+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 71,
+   "skills": [
+    "Incident response",
+    "Root cause analysis",
+    "Linux",
+    "SQL",
+    "AWS",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Java"
+   ],
+   "excerpt": "requirements. Perform root cause analysis and implement corrective and preventative solutions for recurring application issues. Troubleshoot application source code, APIs, database queries, middleware, and system integrations. Develop and implement application defect fixes, minor enhancements, and code refactoring to improve system stability and performance. Monitor application health, availability, performance, system logs, and automated alerts. Participate in critical and high-priority incident response activities. Support production deployments, application patching, release validation, and post-deployment monitoring. Collaborate with software development, database, cybersecurity, and DevSecOps teams to resolve technical issues. Develop and maintain technical documentation, postmortem reports, troubleshooting procedures, and operations and maintenance documentation. Support \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/sporty-group/jobs/database-reliability-engineer",
    "title": "Database Reliability Engineer",
