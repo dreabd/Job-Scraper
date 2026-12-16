@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-16T21:05:54.390942+00:00",
+ "updated": "2026-12-16T21:35:41.882112+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/sporty-group/jobs/database-reliability-engineer",
+   "title": "Database Reliability Engineer",
+   "company": "Sporty Group",
+   "location": "Remote - Albania, Andorra, Anguilla, Antigua and Barbuda, Argentina, Aruba, Austria, Bahamas, Barbados, Belarus, Belgium, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Bosnia and Herzegovina, Brazil, Bulgaria, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Croatia, Cuba, Cura\u00e7ao, Cyprus, Czechia, Denmark, Dominica, Dominican Republic, Ecuador, El Salvador, Estonia, Falkland Islands (Malvinas), Faroe Islands, Finland, France, French Guiana, Germany, Gibraltar, Greece, Greenland, Grenada, Guadeloupe, Guatemala, Guernsey, Guyana, Haiti, Holy See (Vatican City State), Honduras, Hungary, Iceland, Ireland, Isle of Man, Italy, Jamaica, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Martinique, Mexico, Moldova, Monaco, Montenegro, Montserrat, Netherlands, Nicaragua, North Macedonia, Norway, Panama, Paraguay, Peru, Poland, Portugal, Puerto Rico, Romania, Saint Barth\u00e9lemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, San Marino, Serbia, Sint Maarten (Dutch part), Slovakia, Slovenia, Spain, Suriname, Svalbard and Jan Mayen, Sweden, Switzerland, Trinidad and Tobago, Turks and Caicos Islands, Ukraine, United Kingdom, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S., \u00c5land Islands",
+   "url": "https://himalayas.app/companies/sporty-group/jobs/database-reliability-engineer?utm_source=api",
+   "verdict": "GO (warm channel only)",
+   "years": 4,
+   "salary": "",
+   "flags": [
+    "K8s required?"
+   ],
+   "remote": true,
+   "posted": "2026-12-16T20:32:34+00:00",
+   "found": "2026-12-16T21:35:41.882112+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 66,
+   "skills": [
+    "Grafana",
+    "Prometheus",
+    "Terraform",
+    "SQL",
+    "Python",
+    "Jenkins",
+    "Docker",
+    "AWS",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Kubernetes",
+    "Go"
+   ],
+   "excerpt": "What you'll bring 5+ years experience tackling and managing advanced MySQL and MongoDB problems A self-driven Database Reliability Engineer with proven experience in managing large-scale database systems in production environments Have a deep understanding of database architecture, performance optimisation, high availability solutions, and database security best practices Following the latest industry trends in database technologies and are passionate about building reliable, scalable data infrastructure Have strong automation mindset and programming skills to build tools that improve database operations and reliability Understand SLI/SLO/SLA concepts and have experience implementing reliability engineering practices What\u2019s in it for you Sporty is a remote first company in pursuit of sustainability A competitive salary + individual performance based bonuses every quarter 28 days paid \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/xperteez-technology/jobs/software-engineer-platform-engineering-remote-full-time",
    "title": "Software Engineer, Platform Engineering, Remote- Full-time",
