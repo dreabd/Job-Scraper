@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-17T19:05:47.673791+00:00",
+ "updated": "2026-12-17T19:35:39.655806+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/forerunner-technologies/jobs/avaya-noc-support-technician-support-engineer",
+   "title": "Avaya NOC Support Technician / Support Engineer",
+   "company": "Forerunner Technologies",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/forerunner-technologies/jobs/avaya-noc-support-technician-support-engineer?utm_source=api",
+   "verdict": "GO (warm channel only)",
+   "years": 3,
+   "salary": "",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-17T18:37:41+00:00",
+   "found": "2026-12-17T19:35:39.655806+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 64,
+   "skills": [
+    "Incident response",
+    "On-call",
+    "Root cause analysis",
+    "Linux"
+   ],
+   "gaps": [],
+   "excerpt": "Requirements Key Responsibilities1. Technical Support and Troubleshooting Provide Level 2 and Level 3 remote technical support for Avaya telecommunications systems. Diagnose and resolve hardware, software, network connectivity, and telecommunications-related issues. Troubleshoot call routing, SIP trunking, voicemail, system performance, and voice quality issues. Investigate and resolve system outages, service interruptions, and critical customer escalations. Analyze system alarms, error logs, and diagnostic information to identify root causes. Provide remote assistance to field technicians performing installations, upgrades, and repairs. Escalate complex technical issues to Avaya manufacturer support when necessary. 2. Avaya System Administration and Maintenance Support and maintain Avaya communication platforms, including: Avaya Aura Communication Manager Avaya IP Office Avaya Session \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/cyone-inc/jobs/devops-deployment-engineer-killeen-tx-25-30-travel",
    "title": "DevOps Deployment Engineer / Killeen, TX / 25-30% Travel",
