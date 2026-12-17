@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-17T03:05:55.648714+00:00",
+ "updated": "2026-12-17T03:35:43.787163+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/community-tech-alliance/jobs/cloud-engineer-fot",
+   "title": "Cloud Engineer, FoT",
+   "company": "Community Tech Alliance",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/community-tech-alliance/jobs/cloud-engineer-fot?utm_source=api",
+   "verdict": "MAYBE (years not stated)",
+   "years": null,
+   "salary": "$125,000\u2013$150,000/yr",
+   "flags": [
+    "K8s required?"
+   ],
+   "remote": true,
+   "posted": "2026-12-17T02:56:50+00:00",
+   "found": "2026-12-17T03:35:43.787163+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 73,
+   "skills": [
+    "Claude Code",
+    "LLM / AI tools",
+    "Terraform",
+    "SQL",
+    "Python",
+    "Docker",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Kubernetes"
+   ],
+   "excerpt": "Requirements As a Cloud Engineer, you should: Deliver on core infrastructure tasks, including complex cloud migrations and architect production-ready environments for every level of development, ensuring ultimate stability for critical stakeholder deliverables. Act as a technical utility player to map and resolve cross-workstream dependencies, accelerating developer velocity and stabilizing delivery workflows. Bring a security-first mindset to how we build and support products, with specific experience operationalizing strict access controls, data provenance tracking, and IAM policies to meet increasing privacy requirements. Have hands-on experience optimizing performant database architectures and infrastructure to support complex, time-based data models and heavy query loads. When infrastructure work is lighter, contribute to data engineering: building and maintaining BigQuery and \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/wilcore-technologies-inc/jobs/mid-level-application-support-engineer",
    "title": "Mid-level Application Support Engineer",
