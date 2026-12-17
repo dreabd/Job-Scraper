@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-17T17:05:39.066930+00:00",
+ "updated": "2026-12-17T17:35:40.398673+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/cyone-inc/jobs/devops-deployment-engineer-killeen-tx-25-30-travel",
+   "title": "DevOps Deployment Engineer / Killeen, TX / 25-30% Travel",
+   "company": "CyOne, Inc.",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/cyone-inc/jobs/devops-deployment-engineer-killeen-tx-25-30-travel?utm_source=api",
+   "verdict": "GO",
+   "years": 2,
+   "salary": "$110,000\u2013$140,000/yr",
+   "flags": [
+    "clearance",
+    "K8s preferred"
+   ],
+   "remote": true,
+   "posted": "2026-12-17T16:44:15+00:00",
+   "found": "2026-12-17T17:35:40.398673+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 61,
+   "skills": [
+    "Linux",
+    "Python",
+    "Bash",
+    "Jenkins",
+    "Docker",
+    "AWS",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Kubernetes",
+    "Security clearance"
+   ],
+   "excerpt": "requirements allows our expert systems engineers and software developers to successfully transform requirements and software prototypes into mature capability sets and solutions that are consistently well-received and adopted solutions by our customers. By being at the \u201ctip of the spear\u201d our team can help assess our customer\u2019s applicable needs and assist with defining their processes. This enables our team of experts to successfully forecast, design, and engineer future capability requirements to support global DoD operations among our customer bases. Top Reasons to Work with Us DOD COTS solutions provider Strong team of motivated, senior-level resources Fully remote, yet collaborative, team Competitive Compensation Comprehensive Benefits Package! The chance to join a fast-growing software company helping customers with bleeding edge technology Inclusion and Diversity at CyOne Inc. At \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/community-tech-alliance/jobs/cloud-engineer-fot",
    "title": "Cloud Engineer, FoT",
