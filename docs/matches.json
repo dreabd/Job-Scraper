@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-18T03:36:04.555478+00:00",
+ "updated": "2026-12-18T04:26:53.951408+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/openx/jobs/support-engineer-ii",
+   "title": "Support Engineer II",
+   "company": "OpenX",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/openx/jobs/support-engineer-ii?utm_source=api",
+   "verdict": "GO",
+   "years": 2,
+   "salary": "$89,000\u2013$105,000/yr",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-18T01:53:21+00:00",
+   "found": "2026-12-18T04:26:53.951408+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 81,
+   "skills": [
+    "LLM / AI tools",
+    "Root cause analysis",
+    "Linux",
+    "SQL",
+    "Python",
+    "Bash"
+   ],
+   "gaps": [
+    "CS degree"
+   ],
+   "excerpt": "Qualifications Experience and education 3\u20135 years of technical support, support engineering, or technical operations experience 2+ years in a customer-facing role BS in Computer Science, Computer Engineering, or a related field preferred, or equivalent practical experience Working knowledge of programmatic advertising: RTB basics Header bidding Deal IDs Ad quality Technical skills Proficient in at least one of JavaScript, Python, or a comparable language; you can write, read, and modify scripts on your own Comfortable writing and modifying SQL queries against MySQL or another relational database Able to read, debug, and edit JavaScript, including DOM manipulation Solid understanding of HTTP, including response codes and what they mean, plus JSON and web technologies: HTML CSS Web servers Experience writing prompts to leverage AI in meaningful and efficient ways and ensures to never \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/forerunner-technologies/jobs/avaya-noc-support-technician-support-engineer",
    "title": "Avaya NOC Support Technician / Support Engineer",
