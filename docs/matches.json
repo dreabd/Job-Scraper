@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-18T15:05:48.757577+00:00",
+ "updated": "2026-12-18T15:35:48.887019+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/bloom-equity-partners/jobs/cloud-operations-engineer",
+   "title": "Cloud Operations Engineer",
+   "company": "Bloom Equity Partners",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/bloom-equity-partners/jobs/cloud-operations-engineer?utm_source=api",
+   "verdict": "GO",
+   "years": 2,
+   "salary": "",
+   "flags": [
+    "K8s preferred"
+   ],
+   "remote": true,
+   "posted": "2026-12-18T13:50:26+00:00",
+   "found": "2026-12-18T15:35:48.887019+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 92,
+   "skills": [
+    "Incident response",
+    "On-call",
+    "Runbooks",
+    "CloudWatch",
+    "Terraform",
+    "Linux",
+    "SQL",
+    "Bash",
+    "Docker",
+    "AWS",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Kubernetes"
+   ],
+   "excerpt": "What You'll Bring These are the core skills we're looking for. You don't need deep expertise in every item \u2014 if you're strong in most of them and motivated to grow in the rest, we want to talk. Cloud operations experience (essential) \u2014 2+ years in a cloud operations, systems administration, or infrastructure support role Azure and AWS (essential) \u2014 hands-on experience with both platforms: VMs and EC2, networking, storage, monitoring, and identity (Entra ID and IAM) Cloud CLIs \u2014 comfortable with the Azure CLI and AWS CLI, including filtering output with JMESPath queries or jq Scripting (essential) \u2014 can write basic PowerShell and bash scripts with loops, error handling, and CSV or JSON output. You don't need to be a developer, but you should be able to read a script, adapt it, and run it safely Windows Server administration \u2014 IIS, services, event logs, local accounts, and certificates \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/betterrx/jobs/devops-engineer",
    "title": "DevOps Engineer",
