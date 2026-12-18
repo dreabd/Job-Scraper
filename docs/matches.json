@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-18T17:05:53.073872+00:00",
+ "updated": "2026-12-18T17:35:47.926589+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/thrive/jobs/systems-administrator-6743535055",
+   "title": "Systems Administrator",
+   "company": "Thrive",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/thrive/jobs/systems-administrator-6743535055?utm_source=api",
+   "verdict": "GO (warm channel only)",
+   "years": 3,
+   "salary": "",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-18T16:51:28+00:00",
+   "found": "2026-12-18T17:35:47.926589+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 61,
+   "skills": [
+    "Incident response",
+    "On-call",
+    "Root cause analysis",
+    "Bash"
+   ],
+   "gaps": [],
+   "excerpt": "Requirements Responsibilities Communicate with customers via phone, email, and chat in a timely, courteous, empathetic, and professional manner, providing clear updates and case status throughout the resolution process. Perform secondary response and advanced troubleshooting of escalated customer issues, addressing single-user and system-impacting incidents while accurately documenting all actions in Thrive \u2019s tools. Analyze and document unfamiliar client server, workstation, and network environments to determine the fastest and most effective path to incident resolution. Support and troubleshoot diverse computing environments across a wide range of business clients. Perform rapid root-cause analysis of workstation-, server-, and network-level incidents, including complex and escalated issues. Troubleshoot and resolve high-level workstation, server, and network incidents independently, \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/bloom-equity-partners/jobs/cloud-operations-engineer",
    "title": "Cloud Operations Engineer",
