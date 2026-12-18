@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-18T04:26:53.951408+00:00",
+ "updated": "2026-12-18T14:05:53.274907+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/betterrx/jobs/devops-engineer",
+   "title": "DevOps Engineer",
+   "company": "BetterRX",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/betterrx/jobs/devops-engineer?utm_source=api",
+   "verdict": "GO",
+   "years": 1,
+   "salary": "$120,000\u2013$140,000/yr",
+   "flags": [
+    "K8s preferred"
+   ],
+   "remote": true,
+   "posted": "2026-12-18T12:51:04+00:00",
+   "found": "2026-12-18T14:05:53.274907+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 77,
+   "skills": [
+    "On-call",
+    "Terraform",
+    "Linux",
+    "GitHub Actions",
+    "Docker",
+    "AWS",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Kubernetes"
+   ],
+   "excerpt": "Requirements Minimum of 5 years professional development team experience, PHP preferred Minimum of 3 years of experience in a DevOps role. Proficiency in Terraform, Docker and Kubernetes required. Proficient architecting scalable applications using AWS services. Proficient with Git and GitHub Actions. Experience working with AI in DevOps to accelerate performance and verify work. Proficient using Composer and NPM for package management. Experience using APIs and Web Services. Experience with Nginx. Linux/Unix scripting and generally proficient with Linux Experience working in an agile environment. Ability to work effectively in a team and independently. Strong analytical and problem-solving skills. Strong verbal and written communications. Other Requirements Ability to work 100% remote Ability to travel for internal company retreats (twice annually) Bachelor's degree or equivalent \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/openx/jobs/support-engineer-ii",
    "title": "Support Engineer II",
