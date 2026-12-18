@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-18T21:06:17.780350+00:00",
+ "updated": "2026-12-18T21:35:37.360471+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/vsolvit/jobs/systems-administrator",
+   "title": "SYSTEMS ADMINISTRATOR",
+   "company": "VSolvit",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/vsolvit/jobs/systems-administrator?utm_source=api",
+   "verdict": "GO",
+   "years": 2,
+   "salary": "$100,000\u2013$130,000/yr",
+   "flags": [
+    "clearance",
+    "K8s preferred"
+   ],
+   "remote": true,
+   "posted": "2026-12-18T19:36:07+00:00",
+   "found": "2026-12-18T21:35:37.360471+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 72,
+   "skills": [
+    "Incident response",
+    "On-call",
+    "Runbooks",
+    "Linux",
+    "SQL",
+    "Bash",
+    "AWS",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Kubernetes",
+    "Security clearance",
+    "CS degree"
+   ],
+   "excerpt": "Qualifications U.S Citizenship required Bachelor's degree in Computer Science, technology, or related field of studies 2+ years of hands-on systems administration experience, including production Windows Server and Linux environments 2+ years\u2019 experience performing database maintenance in an Oracle 19c environment Experience with server patching, backup and recovery, virtualization, and change management Strong problem solving, multi-tasking, detail-oriented skill and strong teamwork mindset Must be able to obtain and maintain Secret clearance Must have the ability to obtain and maintain a CompTIA Security+ certification If applicable: If you are or have been recently employed by the U.S. government, a post-employment ethics letter will be required if employment with VSolvit is offered Preferred Qualifications Familiarity with Kubernetes/OpenShift and cloud technologies including IBM \u2026",
+   "workplace": "Remote"
+  },
+  {
+   "id": "gh:twilio:8484656",
+   "title": "Technical Support Engineer 3",
+   "company": "Twilio",
+   "location": "Remote - US",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8484656",
+   "verdict": "GO (warm channel only)",
+   "years": 3,
+   "salary": "",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-18T16:08:15-05:00",
+   "found": "2026-12-18T21:35:37.360471+00:00",
+   "favorite": false,
+   "source": "gh",
+   "fit": 45,
+   "skills": [
+    "SQL",
+    "Python"
+   ],
+   "gaps": [
+    "Java"
+   ],
+   "excerpt": "Qualifications&nbsp; Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people who will bring something new to the table! *Required: 3+ years of Technical Support experience or similar relevant experience Full-Stack Javascript Tech Support experience with capabilities to troubleshoot server-side code (bonus would be either of: Node.js, C# or Java or python) and client-side code (JavaScript). React.js is a bonus. A good understanding of Object-Oriented Programming (OOP) concepts Basic understanding of SQL and query-writing skills&nbsp; Good understanding of APIs, HTTP Protocol, and RESTful services Skills in troubleshooting network connectivity issues, with \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/thrive/jobs/systems-administrator-6743535055",
    "title": "Systems Administrator",
