@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-21T23:06:09.225922+00:00",
+ "updated": "2026-12-21T23:35:38.526020+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/alan-partners/jobs/devops-engineer",
+   "title": "Devops Engineer",
+   "company": "Alan Partners",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/alan-partners/jobs/devops-engineer?utm_source=api",
+   "verdict": "GO (warm channel only)",
+   "years": 4,
+   "salary": "",
+   "flags": [
+    "K8s required?"
+   ],
+   "remote": true,
+   "posted": "2026-12-21T22:57:23+00:00",
+   "found": "2026-12-21T23:35:38.526020+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 74,
+   "skills": [
+    "Incident response",
+    "Trading systems",
+    "Grafana",
+    "Prometheus",
+    "Terraform",
+    "Linux",
+    "AWS",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Kubernetes"
+   ],
+   "excerpt": "Requirements 4+ years of hands-on experience in DevOps engineering and AWS cloud environments. Strong practical experience with AWS, Terraform, and Kubernetes. Experience building and maintaining CI/CD pipelines for large-scale enterprise applications. Hands-on experience with monitoring and observability tools such as Prometheus and Grafana. Familiarity with logging solutions such as Fluent Bit and Loki. Strong understanding of Linux systems, networking concepts, and infrastructure troubleshooting. Ability to write clean, maintainable code and develop automation tools. Experience implementing GitOps workflows using Argo CD is an advantage. Experience supporting high-availability, low-latency systems, particularly cryptocurrency exchanges or trading platforms, is highly desirable. Exposure to on-premises infrastructure and hybrid environments is an advantage. Strong communication and \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "gh:andurilindustries:5334019007",
    "title": "NX CAD Support Engineer",
