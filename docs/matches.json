@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-21T22:05:40.151122+00:00",
+ "updated": "2026-12-21T22:35:37.375305+00:00",
  "jobs": [
+  {
+   "id": "gh:andurilindustries:5334019007",
+   "title": "NX CAD Support Engineer",
+   "company": "Anduril",
+   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5334019007?gh_jid=5334019007",
+   "verdict": "GO",
+   "years": 1,
+   "salary": "$101,000",
+   "flags": [
+    "clearance"
+   ],
+   "remote": false,
+   "posted": "2026-12-21T17:12:11-05:00",
+   "found": "2026-12-21T22:35:37.375305+00:00",
+   "favorite": false,
+   "source": "gh",
+   "fit": 41,
+   "skills": [],
+   "gaps": [
+    "Security clearance",
+    "CS degree"
+   ],
+   "excerpt": "Qualifications Education: Associate degree or Bachelor\u2019s degree in Information Technology, Computer Science, Engineering, Drafting/Design, or equivalent work experience. Experience: 2\u20134 years of experience in an IT helpdesk/technical support role. CAD Experience: Minimum 1\u20132 years of experience supporting or directly using CAD platforms (NX, SolidWorks) in a professional environment. Working knowledge interpreting NX Logs/Sys Logs Strong written and verbal communication skills to effectively interact with all levels of the organization. Problem-Solving: Excellent troubleshooting skills with a methodical approach to diagnosing complex software conflicts. Communication: Ability to explain complex technical issues to both highly technical engineers and non-technical staff. Customer Service: A patient, empathetic, and helpful attitude toward end-users under tight deadlines. Organization: \u2026",
+   "workplace": "On-site"
+  },
   {
    "id": "hm:https://himalayas.app/companies/vsolvit/jobs/systems-administrator",
    "title": "SYSTEMS ADMINISTRATOR",
