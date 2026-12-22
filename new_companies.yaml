@@ -1,0 +1,2 @@
+  # --- added by check_boards.py (matching openings at check time in brackets) ---
+  - {name: "ServiceTitan", ats: ashby, slug: servicetitan}   # [1]
