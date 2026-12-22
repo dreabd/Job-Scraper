@@ -1,6 +1,68 @@
 {
- "updated": "2026-12-22T05:56:22.442370+00:00",
+ "updated": "2026-12-22T14:06:18.042358+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/leidos/jobs/access-management-infrastructure-engineer-junior",
+   "title": "Access Management Infrastructure Engineer-Junior",
+   "company": "Leidos",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/leidos/jobs/access-management-infrastructure-engineer-junior?utm_source=api",
+   "verdict": "GO",
+   "years": 2,
+   "salary": "$69,550\u2013$125,725/yr",
+   "flags": [
+    "clearance",
+    "K8s required?"
+   ],
+   "remote": true,
+   "posted": "2026-12-22T12:07:08+00:00",
+   "found": "2026-12-22T14:06:18.042358+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 70,
+   "skills": [
+    "Trading systems",
+    "Terraform",
+    "Puppet",
+    "Linux",
+    "Python",
+    "Docker",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Kubernetes",
+    "Security clearance"
+   ],
+   "excerpt": "requirements and STIGs . Support network monitoring, systems integration, testing, and migration activities. Maintain identity management reports, configuration records, and technical documentation. Collaborate with engineering, cybersecurity, and operations teams to resolve technical issues. What We're Looking For Required Qualifications Active DoD Secret clearance and U.S. citizenship. Bachelor's degree in a related technical field with 2\u20134 years of relevant experience , or a master's degree with 3 years of relevant experience . Additional applicable experience may be considered in place of a degree. DoD IAT Level II certification (Security+ or equivalent) and an approved Computing Environment (CE) certification. Experience supporting enterprise infrastructure, network management, or systems administration. Strong troubleshooting, communication, and problem-solving skills. Ability to \u2026",
+   "workplace": "Remote"
+  },
+  {
+   "id": "tb:https://www.kaiserpermanentejobs.org:104921974592",
+   "title": "Systems Administrator V, Health Systems",
+   "company": "Kaiser Permanente",
+   "location": "Pleasanton, California Employee Status: Regular (Remote)",
+   "url": "https://www.kaiserpermanentejobs.org/job/pleasanton/systems-administrator-v-health-systems/641/104921974592",
+   "verdict": "MAYBE (years not stated)",
+   "years": null,
+   "salary": "$161500 - $209000 / year",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-22T00:00:00+00:00",
+   "found": "2026-12-22T14:06:18.042358+00:00",
+   "favorite": false,
+   "source": "tb",
+   "fit": 56,
+   "skills": [
+    "Incident response",
+    "Trading systems",
+    "Monitoring"
+   ],
+   "gaps": [
+    "CS degree"
+   ],
+   "excerpt": "Qualifications: - Minimum-four-(4)-years-experience-working-with-EPIC-or-comparable-health-system-software OR Minimum-four-(4)-years-scripting-or-programming-experience.- Minimum-two-(2)-years-in-a-leadership-role-working-with-IT-or-operational-teams. Bachelors-degree-in-Computer-Science,-Engineering,-Social-Science,-Education,-Business,-Health-Care-or-related-field-and-Minimum-eight-(8)-years-working-in-IT-or-operations.--Additional-equivalent-work-experience-may-be-substituted-for-the-degree-requirement. Preferred-Qualifications: Four-(4)-years-experience-in-EPIC-administration-and-configuration. Four-(4)-years-experience-in-the-administration-and-custom-configuration-of-large-of-the-shelf-applications-or-software-packages. Two-(2)-years-of-work-experience-in-a-role-requiring-interaction-with-senior-leadership-(e.g.,-Director-level-and-above) \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/alan-partners/jobs/devops-engineer",
    "title": "Devops Engineer",
