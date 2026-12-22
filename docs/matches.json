@@ -1,6 +1,79 @@
 {
- "updated": "2026-12-22T17:05:55.795206+00:00",
+ "updated": "2026-12-22T17:35:44.500012+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/job-mobz/jobs/cloud-infrastructure-engineer",
+   "title": "Cloud Infrastructure Engineer",
+   "company": "Job Mobz",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/job-mobz/jobs/cloud-infrastructure-engineer?utm_source=api",
+   "verdict": "GO (warm channel only)",
+   "years": 3,
+   "salary": "$30,000\u2013$50,000/yr",
+   "flags": [
+    "K8s required?"
+   ],
+   "remote": true,
+   "posted": "2026-12-22T15:31:36+00:00",
+   "found": "2026-12-22T17:35:44.500012+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 72,
+   "skills": [
+    "Claude Code",
+    "LLM / AI tools",
+    "Incident response",
+    "On-call",
+    "Root cause analysis",
+    "Grafana",
+    "Prometheus",
+    "CloudWatch",
+    "Terraform",
+    "Linux",
+    "SQL",
+    "Python",
+    "Docker",
+    "AWS",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Kubernetes",
+    "Go"
+   ],
+   "excerpt": "Qualifications 3-5 years of building and operating production infrastructure on AWS (or a comparable cloud platform, with willingness to go deep on AWS). Strong experience with infrastructure as code, ideally Terraform, in a team setting. Practical experience designing and maintaining CI/CD pipelines and automated deployments. Experience running containerized workloads (ECS, EKS, or Kubernetes) in production. Comfortable with networking fundamentals: TCP/IP, DNS, load balancing, TLS, and cloud networking concepts. Comfortable with Linux and systems fundamentals. Proficiency in at least one scripting or programming language (Python, Go, or similar) for automation and tooling. Experience with monitoring, logging, and alerting tools, and a track record of debugging production issues from logs and metrics. Working knowledge of relational databases and SQL from an operational perspective. \u2026",
+   "workplace": "Remote"
+  },
+  {
+   "id": "hm:https://himalayas.app/companies/ultraviolet-cyber/jobs/incident-response-analyst",
+   "title": "Incident Response Analyst",
+   "company": "UltraViolet Cyber",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/ultraviolet-cyber/jobs/incident-response-analyst?utm_source=api",
+   "verdict": "MAYBE (years not stated)",
+   "years": null,
+   "salary": "$120,000\u2013$140,000/yr",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-22T16:57:00+00:00",
+   "found": "2026-12-22T17:35:44.500012+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 77,
+   "skills": [
+    "LLM / AI tools",
+    "Incident response",
+    "Root cause analysis",
+    "Runbooks",
+    "Linux",
+    "Python",
+    "AWS"
+   ],
+   "gaps": [
+    "CS degree"
+   ],
+   "excerpt": "who you are dealing with during an incident. Own assigned investigative workstreams, and escalate findings and blockers to the incident lead. Carry out containment and eradication steps with customer teams, and recommend recovery and hardening actions. Document findings and evidence handling, and write technical reports and executive summaries. Communicate clearly with customer security teams, executives, and legal counsel during active incidents. Work with our threat intelligence, SOC, and account teams to apply actor intelligence to scoping, hand off findings, and support the customer relationship. Contribute to playbooks, runbooks, and tooling that speed up investigations. What You've Done: 4 or more years of experience in security operations or incident response, including 2 or more years of hands-on incident response. Working knowledge of host analysis (Windows plus Linux or \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/leidos/jobs/access-management-infrastructure-engineer-junior",
    "title": "Access Management Infrastructure Engineer-Junior",
