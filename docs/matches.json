@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-22T19:06:01.008919+00:00",
+ "updated": "2026-12-22T19:35:44.956152+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/unisys/jobs/system-engineer-incident-response-support-team",
+   "title": "System Engineer - Incident Response Support Team",
+   "company": "Unisys",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/unisys/jobs/system-engineer-incident-response-support-team?utm_source=api",
+   "verdict": "MAYBE (years not stated)",
+   "years": null,
+   "salary": "",
+   "flags": [
+    "contract?"
+   ],
+   "remote": true,
+   "posted": "2026-12-22T18:59:31+00:00",
+   "found": "2026-12-22T19:35:44.956152+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 66,
+   "skills": [
+    "Incident response",
+    "Root cause analysis",
+    "Linux",
+    "Monitoring"
+   ],
+   "gaps": [],
+   "excerpt": "you have: BA/BS degree and 0\u20132 years of relevant experience, or an equivalent combination of education and experience. Experience with Avamar Backup and Restore processes. Experience with BMC Control-M L1 monitoring and batch job support activities, including job monitoring, reruns, escalation handling, and recovery procedures. Windows Server administration and maintenance experience. Familiarity with Incident Management tools such as ServiceNow. Experience in escalation management and priority incident handling. Ability to collaborate effectively with customers and cross-functional technical teams. Ability to follow documented operational, backup, patch management, and support procedures. Familiarity with IT Service Management (ITSM) processes and terminology. Knowledge of Microsoft Server products and infrastructure support. Basic understanding of Cloud Engineering concepts, cloud \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/job-mobz/jobs/cloud-infrastructure-engineer",
    "title": "Cloud Infrastructure Engineer",
