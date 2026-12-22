@@ -48,6 +48,15 @@ title_include:
   - dataops
   - noc engineer
   - network operations center
+  # added 2026-12-22 More Adjacent Roles
+  - implementation engineer
+  - implementation consultant
+  - implementation specialist
+  - integration engineer
+  - solutions engineer
+  - technical account manager
+  - automation engineer
+  - incident manager
 
 # Title must NOT match any of these.
 title_exclude:

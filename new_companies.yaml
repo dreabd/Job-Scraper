@@ -240,3 +240,4 @@
   - {name: "ZipRecruiter LA", ats: greenhouse, slug: ziprecruiter}   # [0]
   - {name: "Wpromote", ats: lever, slug: wpromote}   # [0]
   - {name: "Bandai Namco", ats: greenhouse, slug: bandainamco}   # [0]
+  - {name: "ServiceTitan", ats: ashby, slug: servicetitan}   # [1]
