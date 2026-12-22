@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-22T21:05:41.811381+00:00",
+ "updated": "2026-12-22T21:35:46.865654+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/cisco/jobs/incident-response-analyst-agentic-soc",
+   "title": "Incident Response Analyst - Agentic SOC",
+   "company": "Cisco",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/cisco/jobs/incident-response-analyst-agentic-soc?utm_source=api",
+   "verdict": "GO (warm channel only)",
+   "years": 3,
+   "salary": "$116,600\u2013$147,900/yr",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-22T20:00:07+00:00",
+   "found": "2026-12-22T21:35:46.865654+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 67,
+   "skills": [
+    "LLM / AI tools",
+    "Incident response",
+    "Runbooks",
+    "Python",
+    "Bash",
+    "Monitoring"
+   ],
+   "gaps": [],
+   "excerpt": "Minimum Qualifications Bachelors + 5 years of related experience, or Masters + 3 years of related experience, or PhD + 0 years of related experience, or equivalent related work experience No supervisory experience required but should have served as a team lead. 4+ years of experience in security operations, incident response, or security monitoring, including alert triage and investigation with SIEM, EDR, identity, and cloud tooling, plus knowledge of incident response process and common attacker techniques. Experience building agent tools or integrations: LLM tool calling, Model Context Protocol (MCP) servers, or retrieval-augmented generation (RAG) over runbooks and case history. Experience designing evaluations for LLM or agent output (golden datasets, scoring rubrics, regression tests) and running them in GitLab CI/CD pipelines with automated testing and approval gates. Experience \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/unisys/jobs/system-engineer-incident-response-support-team",
    "title": "System Engineer - Incident Response Support Team",
