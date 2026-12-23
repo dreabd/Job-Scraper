@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-23T03:05:46.808036+00:00",
+ "updated": "2026-12-23T03:35:58.981325+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/vcluster-labs/jobs/customer-support-engineer",
+   "title": "Customer Support Engineer",
+   "company": "vCluster Labs",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/vcluster-labs/jobs/customer-support-engineer?utm_source=api",
+   "verdict": "GO",
+   "years": 2,
+   "salary": "$95,000\u2013$125,000/yr",
+   "flags": [
+    "K8s required?"
+   ],
+   "remote": true,
+   "posted": "2026-12-23T02:10:20+00:00",
+   "found": "2026-12-23T03:35:58.981325+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 92,
+   "skills": [
+    "LLM / AI tools",
+    "On-call",
+    "Root cause analysis",
+    "Runbooks",
+    "Terraform",
+    "Linux",
+    "Python",
+    "Bash",
+    "AWS"
+   ],
+   "gaps": [
+    "Kubernetes"
+   ],
+   "excerpt": "you bring: Kubernetes Experience: 2+ years of hands-on Kubernetes experience in production, including real outages and workloads under stress. Linux: Strong Linux administration skills and a working understanding of the OS layer under Kubernetes. Kubernetes Fundamentals: Solid Kubernetes fundamentals: workloads, services, networking (CNI), storage (CSI) and RBAC, with the ability to work in a live cluster without a cheat sheet. Support Experience: Prior experience in a customer-facing technical support or similar role. Technical Writing: Clear technical writing for Slack and tickets. Ownership: The ability to work independently, manage several customer issues at once, and see them through to resolution. Fast Learner: Comfort learning fast on a product that is still evolving. Bonus points for: Tenant Isolation: Hands-on experience with tenant clusters or tenant isolation in Kubernetes. \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/cisco/jobs/incident-response-analyst-agentic-soc",
    "title": "Incident Response Analyst - Agentic SOC",
