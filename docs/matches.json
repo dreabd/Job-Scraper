@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-23T21:05:57.807133+00:00",
+ "updated": "2026-12-23T21:35:56.121503+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/miratech/jobs/junior-ai-automation-engineer",
+   "title": "Junior AI Automation Engineer",
+   "company": "Miratech",
+   "location": "Remote - Canada, United States",
+   "url": "https://himalayas.app/companies/miratech/jobs/junior-ai-automation-engineer?utm_source=api",
+   "verdict": "GO",
+   "years": 2,
+   "salary": "",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-23T19:51:30+00:00",
+   "found": "2026-12-23T21:35:56.121503+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 91,
+   "skills": [
+    "LLM / AI tools",
+    "Incident response",
+    "Runbooks",
+    "Terraform",
+    "Python",
+    "GitHub Actions",
+    "AWS",
+    "Monitoring"
+   ],
+   "gaps": [],
+   "excerpt": "Miratech is seeking a highly skilled Junior AI & Intelligent Automation Engineer to design, develop, and implement enterprise-grade AI agents and intelligent automation solutions. The ideal candidate will have strong hands-on experience with Microsoft Copilot Studio, Azure OpenAI, Agentic AI, Python, and Microsoft Power Platform. This role focuses on building secure, scalable AI-powered automation solutions, orchestrating multi-agent systems, integrating enterprise applications, and automating IT operations, security, and compliance workflows. Responsibilities Design, develop, and maintain enterprise-grade AI agents using Microsoft Copilot Studio, including generative orchestration, conversational workflows, knowledge sources, actions, and custom connectors. Build Retrieval-Augmented Generation (RAG) solutions using Azure OpenAI and Azure AI Search, incorporating prompt engineering, \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/vcluster-labs/jobs/customer-support-engineer",
    "title": "Customer Support Engineer",
