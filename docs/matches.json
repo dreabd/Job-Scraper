@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-24T17:05:50.963966+00:00",
+ "updated": "2026-12-24T17:35:56.171325+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/bcs365/jobs/digital-forensics-and-incident-response-analyst",
+   "title": "Digital Forensics and Incident Response Analyst",
+   "company": "BCS365",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/bcs365/jobs/digital-forensics-and-incident-response-analyst?utm_source=api",
+   "verdict": "MAYBE (years not stated)",
+   "years": null,
+   "salary": "$90,000\u2013$120,000/yr",
+   "flags": [
+    "clearance"
+   ],
+   "remote": true,
+   "posted": "2026-12-24T16:02:42+00:00",
+   "found": "2026-12-24T17:35:56.171325+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 61,
+   "skills": [
+    "Incident response",
+    "On-call",
+    "Trading systems",
+    "Linux",
+    "Python",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Security clearance",
+    "CS degree"
+   ],
+   "excerpt": "requirements. Maintain forensic tools and examination environments; apply lessons learned to improve detection, forensic readiness, and incident response procedures. Competencies, Skills, and Qualifications Required Qualifications Bachelor's degree in digital forensics, cybersecurity, computer science, information technology, or a related field, or an equivalent combination of relevant education, training, and professional experience. At least three years of relevant cybersecurity experience, including practical digital forensics or incident response work. Practical experience preserving evidence integrity and documenting forensic examinations, including disk, memory, log, and timeline analysis. Working knowledge of Windows and Linux operating systems, file systems, networking protocols, and common attacker techniques. Proficiency with forensic tools such as EnCase, FTK, X-Ways \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/industrial-electric-manufacturing/jobs/systems-administrator",
    "title": "Systems Administrator",
