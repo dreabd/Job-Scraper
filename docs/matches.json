@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-24T23:05:46.610204+00:00",
+ "updated": "2026-12-24T23:35:53.066908+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/inv/jobs/automation-engineer-worlwide-remote",
+   "title": "Automation Engineer - Worlwide Remote",
+   "company": "Invisible Technologies",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/inv/jobs/automation-engineer-worlwide-remote?utm_source=api",
+   "verdict": "MAYBE (years not stated)",
+   "years": null,
+   "salary": "",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-24T21:53:34+00:00",
+   "found": "2026-12-24T23:35:53.066908+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 66,
+   "skills": [
+    "Linux",
+    "SQL",
+    "Python",
+    "Docker",
+    "AWS"
+   ],
+   "gaps": [],
+   "excerpt": "Job Responsibilities: Create crawlers for each source URL by using Python modules [scrapy, selenium, requests, BeautifulSoup and splash] Create and maintain scrapy pipelines and middlewares to manage the output from the crawlers. Create crawlers for all types of websites irrespective of the technical roadblocks. Manage the crawlers to overcome technical challenges like IP ban, geolocation ban, captcha and bot blocking services. Write SQL queries to manage database operations using Python modules like sqlalchemyDeploy the python scripts / crawlers to Linux based AWS servers SkillsMust Haves: Strong hands-on experience in Python programming Good experience with scraping libraries such as Requests, BeautifulSoup, Selenium and Scrapy. Proven 3+ experience working on web development frameworks such as Flask/Django/FastAPI/Tornado/PandasKnowledge of building APIs and services using REST. \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/ptc/jobs/associate-cloud-operations-and-quality-engineer",
    "title": "Associate Cloud Operations and Quality Engineer",
