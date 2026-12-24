@@ -1,6 +1,109 @@
 {
- "updated": "2026-12-24T19:06:22.989672+00:00",
+ "updated": "2026-12-24T19:32:17.992296+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/ptc/jobs/associate-cloud-operations-and-quality-engineer",
+   "title": "Associate Cloud Operations and Quality Engineer",
+   "company": "PTC",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/ptc/jobs/associate-cloud-operations-and-quality-engineer?utm_source=api",
+   "verdict": "GO",
+   "years": 1,
+   "salary": "$55,000\u2013$65,000/yr",
+   "flags": [
+    "clearance"
+   ],
+   "remote": true,
+   "posted": "2026-12-24T18:25:58+00:00",
+   "found": "2026-12-24T19:32:17.992296+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 64,
+   "skills": [
+    "Incident response",
+    "On-call",
+    "Linux",
+    "Bash",
+    "Docker",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Java",
+    "Security clearance",
+    "CS degree"
+   ],
+   "excerpt": "requirements evolve. Required Skills: \u20221 -3 years Linux experience \u2022Strong, proven diagnostic and troubleshooting Skills \u2022Experience with web server and Java servlet container experience \u2022Experience with monitoring software or comparable \u2022Excellent Communication skills; Verbal and Written Motivational Fit: \u2022Must be able to evaluate incidents and prioritize accordingly \u2022Able to work and contribute to a team environment \u2022Flexible, detail oriented and organized with the ability to multitask and work independently \u2022Ability to work in a fast paced environment Preferred background: \u20222+ years working in an IT Help Desk type environment. \u2022Understanding of Web technology \u2022TCP / IP Stack / Network Troubleshooting \u2022Experience with Zabbix, Salesforce.com, VMware, SALT, Windows, and Linux. \u2022Experience scripting with Powershell and Bash \u2022Experience using an ITSM Ticketing System Basic \u2026",
+   "workplace": "Remote"
+  },
+  {
+   "id": "hm:https://himalayas.app/companies/wambi/jobs/devops-engineer-contract-remote",
+   "title": "DevOps Engineer - Contract, Remote",
+   "company": "Wambi",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/wambi/jobs/devops-engineer-contract-remote?utm_source=api",
+   "verdict": "GO (warm channel only)",
+   "years": 3,
+   "salary": "",
+   "flags": [
+    "K8s required?",
+    "contract?"
+   ],
+   "remote": true,
+   "posted": "2026-12-24T18:33:47+00:00",
+   "found": "2026-12-24T19:32:17.992296+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 77,
+   "skills": [
+    "LLM / AI tools",
+    "Incident response",
+    "Root cause analysis",
+    "Terraform",
+    "Linux",
+    "SQL",
+    "Python",
+    "Bash",
+    "GitHub Actions",
+    "Docker",
+    "AWS",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Kubernetes"
+   ],
+   "excerpt": "The DevOps Engineer at Wambi will build, automate, and maintain the infrastructure that keeps our web and mobile applications secure, reliable, and easy to ship. You'll improve how code moves from development to production, strengthen monitoring and security, and use AI tools to automate routine work and solve problems faster. We ship small changes often, so we need someone who values steady, safe releases and enjoys making other engineers more productive. Responsibilities include but are not limited to: Infrastructure & Automation Build and maintain AWS cloud infrastructure using infrastructure as code (Terraform and Terragrunt). Manage development, pre-staging, and production environments so they stay consistent and dependable. Automate repetitive tasks and improve tooling for the engineering team. Monitor cloud usage and recommend ways to improve performance and control costs. \u2026",
+   "workplace": "Remote"
+  },
+  {
+   "id": "hm:https://himalayas.app/companies/impiricus/jobs/data-platform-integration-engineer-contract",
+   "title": "Data Platform & Integration Engineer (Contract)",
+   "company": "Impiricus",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/impiricus/jobs/data-platform-integration-engineer-contract?utm_source=api",
+   "verdict": "MAYBE (years not stated)",
+   "years": null,
+   "salary": "$90\u2013$90/hr",
+   "flags": [
+    "contract?"
+   ],
+   "remote": true,
+   "posted": "2026-12-24T18:31:51+00:00",
+   "found": "2026-12-24T19:32:17.992296+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 75,
+   "skills": [
+    "LLM / AI tools",
+    "Runbooks",
+    "Terraform",
+    "SQL",
+    "Python",
+    "AWS"
+   ],
+   "gaps": [],
+   "excerpt": "Requirements Proven record of completing Snowflake projects from design to delivery, including data modeling and performance tuning with SQL and Python. Experience delivering end-to-end ETL/ELT pipeline projects in production with Airbyte, Airflow (or Snowpark) and dbt. Experience successfully completing infrastructure projects using Terraform/IaC and CI/CD, from initial setup through staging deployment (Spacelift or similar preferred). Has taken cloud projects on AWS or GCP through to successful go live. Has seen SaaS-to-warehouse ingestion projects (e.g., HubSpot, NetSuite, Clay) through to completion, including reconciliation against source systems. Experience leading a business ontology and data catalog project from definition to final handoff. Track record of finishing API and system integration projects on schedule and tested end to end. Experience wrapping up projects with \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/bcs365/jobs/digital-forensics-and-incident-response-analyst",
    "title": "Digital Forensics and Incident Response Analyst",
