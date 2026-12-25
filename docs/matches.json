@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-25T05:02:14.699995+00:00",
+ "updated": "2026-12-25T14:05:36.945660+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/lentech-inc/jobs/databricks-platform-engineer",
+   "title": "Databricks Platform Engineer",
+   "company": "Lentech Inc.",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/lentech-inc/jobs/databricks-platform-engineer?utm_source=api",
+   "verdict": "MAYBE (years not stated)",
+   "years": null,
+   "salary": "",
+   "flags": [
+    "K8s required?"
+   ],
+   "remote": true,
+   "posted": "2026-12-25T12:02:09+00:00",
+   "found": "2026-12-25T14:05:36.945660+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 66,
+   "skills": [
+    "Grafana",
+    "Prometheus",
+    "CloudWatch",
+    "Python",
+    "Bash",
+    "Docker",
+    "AWS",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Kubernetes",
+    "CS degree"
+   ],
+   "excerpt": "Qualifications: 12 YOE in software application development roles Must be able to obtain and maintain a NASA Public Trust background investigation MUST BE A US CITIZEN In-depth understanding of AWS fundamentals and services in a multi-account structure (networking, security, compute) Demonstrated hands-on and design experience developing and applying cloud solutions to include hands-on experience with the following: Databricks Managing AWS environments Microservice architecture and deploying containerized applications using Docker and or Kubernetes . Experience with large, multi-tenant Infrastructure as code (IaC) codebases using T erraform and Terragrunt. Experience with Git version control and enterprise platforms (such as GitLab or GitHub), including building and maintaining CI/CD pipelines. Experience with programming and scripting languages such as Python, Bash, or Go. Experience \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/wambi/jobs/devops-engineer",
    "title": "DevOps Engineer",
