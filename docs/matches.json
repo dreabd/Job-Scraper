@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-25T17:06:13.389796+00:00",
+ "updated": "2026-12-25T17:35:46.835487+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/corvex/jobs/network-automation-engineer-gpu-cloud-infrastructure",
+   "title": "Network Automation Engineer, GPU Cloud Infrastructure",
+   "company": "Corvex",
+   "location": "Remote - Afghanistan, Albania, Algeria, American Samoa, Andorra, Angola, Anguilla, Antarctica, Antigua and Barbuda, Argentina, Armenia, Aruba, Australia, Austria, Azerbaijan, Bahamas, Bahrain, Bangladesh, Barbados, Belarus, Belgium, Belize, Benin, Bermuda, Bhutan, Bolivia, Bonaire, Sint Eustatius and Saba, Bosnia and Herzegovina, Botswana, Bouvet Island, Brazil, British Indian Ocean Territory, Brunei Darussalam, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cambodia, Cameroon, Canada, Cayman Islands, Central African Republic, Chad, Chile, China, Christmas Island, Cocos (Keeling) Islands, Colombia, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Costa Rica, Croatia, Cuba, Cura\u00e7ao, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Djibouti, Dominica, Dominican Republic, Ecuador, Egypt, El Salvador, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Falkland Islands (Malvinas), Faroe Islands, Fiji, Finland, France, French Guiana, French Polynesia, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Grenada, Guadeloupe, Guam, Guatemala, Guernsey, Guinea, Guinea-Bissau, Guyana, Haiti, Heard Island and McDonald Islands, Holy See (Vatican City State), Honduras, Hong Kong, Hungary, Iceland, India, Indonesia, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jamaica, Japan, Jersey, Jordan, Kazakhstan, Kenya, Kiribati, Kosovo, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Macao, Madagascar, Malawi, Malaysia, Maldives, Mali, Malta, Marshall Islands, Martinique, Mauritania, Mauritius, Mayotte, Mexico, Micronesia, Federated States of, Moldova, Monaco, Mongolia, Montenegro, Montserrat, Morocco, Mozambique, Myanmar, Namibia, Nauru, Nepal, Netherlands, New Caledonia, New Zealand, Nicaragua, Niger, Nigeria, Niue, Norfolk Island, North Macedonia, Northern Mariana Islands, Norway, Oman, Pakistan, Palau, Palestine, State of, Panama, Papua New Guinea, Paraguay, Peru, Philippines, Pitcairn, Poland, Portugal, Puerto Rico, Qatar, Romania, Russian Federation, Rwanda, R\u00e9union, Saint Barth\u00e9lemy, Saint Helena, Ascension and Tristan da Cunha, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Samoa, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Singapore, Sint Maarten (Dutch part), Slovakia, Slovenia, Solomon Islands, Somalia, South Africa, South Korea, South Sudan, Spain, Sri Lanka, Sudan, Suriname, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Taiwan, Tajikistan, Tanzania, Thailand, Timor-Leste, Togo, Tokelau, Tonga, Trinidad and Tobago, Tunisia, Turkey, Turkmenistan, Turks and Caicos Islands, Tuvalu, Uganda, Ukraine, United Arab Emirates, United Kingdom, United States, United States Minor Outlying Islands, Uruguay, Uzbekistan, Vanuatu, Venezuela, Vietnam, Virgin Islands, British, Virgin Islands, U.S., Wallis and Futuna, Western Sahara, Yemen, Zambia, Zimbabwe, \u00c5land Islands",
+   "url": "https://himalayas.app/companies/corvex/jobs/network-automation-engineer-gpu-cloud-infrastructure?utm_source=api",
+   "verdict": "GO (warm channel only)",
+   "years": 3,
+   "salary": "",
+   "flags": [
+    "K8s preferred"
+   ],
+   "remote": true,
+   "posted": "2026-12-25T16:58:12+00:00",
+   "found": "2026-12-25T17:35:46.835487+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 72,
+   "skills": [
+    "Claude Code",
+    "Incident response",
+    "Runbooks",
+    "Grafana",
+    "Prometheus",
+    "Terraform",
+    "Linux",
+    "Python",
+    "Bash",
+    "GitHub Actions",
+    "Docker"
+   ],
+   "gaps": [
+    "Kubernetes",
+    "Go"
+   ],
+   "excerpt": "What we're looking for Required 7+ years in network engineering, network automation, or infrastructure software, with at least 3 years building network automation used in production Strong Python: you write maintainable, tested code (pytest, typing, packaging), not just one-off scripts Hands-on ZTP and Day 0 automation experience: DHCP options, ONIE and/or vendor ZTP, image staging, and bootstrapping large numbers of devices without console access Git-driven config management: Jinja2 templating, config rendering from a source of truth, and deploying network changes through CI/CD pipelines (GitHub Actions, GitLab CI, or similar) Production experience with Ansible and Terraform for network or infrastructure automation, plus solid Bash Experience with network device APIs and automation libraries: NETCONF, gNMI, REST, Nornir, NAPALM, Netmiko, PyEZ, or equivalent Working experience with \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/lentech-inc/jobs/databricks-platform-engineer",
    "title": "Databricks Platform Engineer",
