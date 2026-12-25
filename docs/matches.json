@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-25T21:05:45.773747+00:00",
+ "updated": "2026-12-25T21:35:47.746057+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/metasys/jobs/tech-ops-internship",
+   "title": "Tech Ops Internship",
+   "company": "Metasys",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/metasys/jobs/tech-ops-internship?utm_source=api",
+   "verdict": "MAYBE (years not stated)",
+   "years": null,
+   "salary": "",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-25T19:31:24+00:00",
+   "found": "2026-12-25T21:35:47.746057+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 74,
+   "skills": [
+    "Incident response",
+    "Runbooks",
+    "Grafana",
+    "Prometheus",
+    "Linux",
+    "Monitoring"
+   ],
+   "gaps": [
+    "CS degree"
+   ],
+   "excerpt": "requirements for AI/ML and Data teams Required Skills & Qualifications Currently pursuing or recently completed a degree in Computer Science, IT, Information Systems, Engineering, or related field Basic proficiency with operating systems (Windows, macOS, Linux) Strong problem-solving and troubleshooting skills Good communication skills and a user-support mindset Ability to manage multiple requests and priorities Preferred / Technical Skills Familiarity with monitoring and logging tools (Grafana, Prometheus, Loki \u2013 nice to have) Basic understanding of identity and access management concepts Experience with service desk or ticketing systems Understanding of basic networking concepts (DNS, VPN, TCP/IP) Exposure to cloud platforms or internal IT systems Basic knowledge of security and access control best practices What You Will Gain Hands-on experience in technical operations and IT \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/corvex/jobs/network-automation-engineer-gpu-cloud-infrastructure",
    "title": "Network Automation Engineer, GPU Cloud Infrastructure",
