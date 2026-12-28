@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-27T17:08:25.187458+00:00",
+ "updated": "2026-12-28T14:05:53.726355+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/mutual-of-omaha/jobs/aws-platform-engineer-cdk-developer-tooling-533751277",
+   "title": "AWS Platform Engineer \u2013 CDK & Developer Tooling",
+   "company": "Mutual Of Omaha",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/mutual-of-omaha/jobs/aws-platform-engineer-cdk-developer-tooling-533751277?utm_source=api",
+   "verdict": "GO",
+   "years": 2,
+   "salary": "$120,000\u2013$135,000/yr",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-28T09:14:56+00:00",
+   "found": "2026-12-28T14:05:53.726355+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 70,
+   "skills": [
+    "Terraform",
+    "GitHub Actions",
+    "AWS",
+    "Monitoring"
+   ],
+   "gaps": [],
+   "excerpt": "WHAT YOU'LL BRING: Production Software Engineering: 5+ years of software development experience in an object-oriented language, with a strong preference for TypeScript or JavaScript (including advanced types, interface design, and asynchronous patterns). Production Infrastructure as Code Experience: 2+ years of hands-on experience authoring, deploying, and debugging infrastructure as code. AWS CDK v2 in TypeScript is strongly preferred; Terraform module authoring will also be considered. Experience should include writing custom L3 constructs or reusable Terraform modules with proper scoping and lifecycle controls. Advanced IaC and State Management: Strong experience managing complex infrastructure as code deployments, such as CDK aspects, escape hatches (modifying underlying L1 CloudFormation structures), cross-stack references, and structural deployment barriers, or Terraform remote \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/metasys/jobs/tech-ops-internship",
    "title": "Tech Ops Internship",
