@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-29T01:05:50.992937+00:00",
+ "updated": "2026-12-29T01:35:46.883494+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/micro1/jobs/software-engineer-platform-engineering",
+   "title": "Software Engineer, Platform Engineering",
+   "company": "micro1",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/micro1/jobs/software-engineer-platform-engineering?utm_source=api",
+   "verdict": "GO (warm channel only)",
+   "years": 4,
+   "salary": "$200,000\u2013$300,000/yr",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-28T23:20:23+00:00",
+   "found": "2026-12-29T01:35:46.883494+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 67,
+   "skills": [
+    "Claude Code",
+    "LLM / AI tools",
+    "SQL",
+    "AWS",
+    "Monitoring"
+   ],
+   "gaps": [],
+   "excerpt": "What We're Looking For 4+ years of professional software engineering experience. Strong hands-on experience with JavaScript/TypeScript, React, and Node.js across the full stack. Experience as an early member of an engineering team, helping a startup grow and scale over time. A track record of building and scaling products in high-growth startup environments. AI-native mindset: You actively use AI coding tools (like Cursor, Claude Code, or similar) as part of your daily workflow and know how to get the most out of them. Experience taking products from idea to production and adapting systems as the business grows. Solid experience with PostgreSQL or similar relational databases. Experience with REST APIs, cloud platforms (AWS or similar), and modern backend architectures. Comfortable working with ambiguity, making decisions independently, and taking ownership of your work. A hands-on, \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/mutual-of-omaha/jobs/aws-platform-engineer-cdk-developer-tooling-533751277",
    "title": "AWS Platform Engineer \u2013 CDK & Developer Tooling",
