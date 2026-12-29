@@ -1,6 +1,64 @@
 {
- "updated": "2026-12-29T21:05:58.396247+00:00",
+ "updated": "2026-12-29T21:36:14.793993+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/kinsta/jobs/support-engineer-amers-ftc",
+   "title": "Support Engineer - AMERS - FTC",
+   "company": "Kinsta",
+   "location": "Remote - Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Cura\u00e7ao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barth\u00e9lemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+   "url": "https://himalayas.app/companies/kinsta/jobs/support-engineer-amers-ftc?utm_source=api",
+   "verdict": "MAYBE (years not stated)",
+   "years": null,
+   "salary": "",
+   "flags": [
+    "contract?"
+   ],
+   "remote": true,
+   "posted": "2026-12-29T19:36:27+00:00",
+   "found": "2026-12-29T21:36:14.793993+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 60,
+   "skills": [
+    "Linux",
+    "SQL",
+    "Docker"
+   ],
+   "gaps": [],
+   "excerpt": "You Bring To The Role: You are completely fluent in English with excellent written communication skills. Great customer service skills with online customer service experience. Bonus Points If You: Have experience with the following technologies: Linux, NGINX, MySQL/MariaDB, PHP, DNS, CDN, and caching (object and page). Have an understanding of WordPress: database structure, file/directory structure, wp-config.php directives, and other common WordPress topics. Experience with WP-CLI is preferable. Are comfortable navigating within a command line environment, including file management, reading and interpreting server logs, and attention to detail with command line syntax. Have familiarity with Cloudflare, Buildpacks, Dockerfiles, third-party Git repository services (such as GitHub, GitLab, and Bitbucket), npm, or Composer is beneficial. Our Benefits: Annual remote expense budge t. \u2026",
+   "workplace": "Remote"
+  },
+  {
+   "id": "hm:https://himalayas.app/companies/ais-applied-information-sciences/jobs/devsecops-automation-engineer",
+   "title": "DevSecOps Automation Engineer",
+   "company": "AIS (Applied Information Sciences)",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/ais-applied-information-sciences/jobs/devsecops-automation-engineer?utm_source=api",
+   "verdict": "MAYBE (years not stated)",
+   "years": null,
+   "salary": "$90,000\u2013$137,000/yr",
+   "flags": [
+    "contract?"
+   ],
+   "remote": true,
+   "posted": "2026-12-29T19:36:04+00:00",
+   "found": "2026-12-29T21:36:14.793993+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 72,
+   "skills": [
+    "Incident response",
+    "Terraform",
+    "Python",
+    "Bash",
+    "GitHub Actions",
+    "AWS",
+    "Monitoring"
+   ],
+   "gaps": [],
+   "excerpt": "qualifications align with our compensation structure during the interview process. Applied Information Sciences does not discriminate on the basis of race, national origin, religion, color, gender, sexual orientation, age, disability, protected veteran status, or any other basis. Employment decisions are based solely on qualifications, merit, and business needs. Originally posted on Himalayas",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/aderant/jobs/cloud-engineer-delivery",
    "title": "Cloud Engineer - Delivery",
