@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-29T15:06:04.765298+00:00",
+ "updated": "2026-12-29T15:36:01.523359+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/aderant/jobs/cloud-engineer-delivery",
+   "title": "Cloud Engineer - Delivery",
+   "company": "Aderant",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/aderant/jobs/cloud-engineer-delivery?utm_source=api",
+   "verdict": "GO",
+   "years": 2,
+   "salary": "",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-29T13:47:16+00:00",
+   "found": "2026-12-29T15:36:01.523359+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 79,
+   "skills": [
+    "On-call",
+    "Terraform",
+    "SQL",
+    "AWS",
+    "Monitoring"
+   ],
+   "gaps": [],
+   "excerpt": "requirements and configuration guides. Configuring, maintaining, and upgrading environments for Aderant \u2019s project teams and our clients via automation. Designing, building, validating, and troubleshooting secure connectivity between client networks and Aderant \u2019s AWS-hosted environments, with site-to-site IPsec VPN as the primary pattern. Working directly with client IT, network, and firewall engineers on live implementation and troubleshooting calls, guiding them through network requirements, IP addressing and subnet planning, routing, firewall rules, and allow-listing. Diagnosing connectivity and performance problems end to end across client firewalls, the internet path, AWS VPC networking, DNS, and Windows hosts, using packet captures, traceroute, VPN and flow logs, and engaging AWS Support when needed. Configuring and validating DNS resolution (including conditional forwarders) \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/micro1/jobs/software-engineer-platform-engineering",
    "title": "Software Engineer, Platform Engineering",
