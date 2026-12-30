@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-30T02:06:01.399296+00:00",
+ "updated": "2026-12-30T02:35:47.140374+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/crowdstrike/jobs/infrastructure-engineer-techops-cicd-image-management",
+   "title": "Infrastructure Engineer, TechOps CICD Image Management",
+   "company": "Crowdstrike",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/crowdstrike/jobs/infrastructure-engineer-techops-cicd-image-management?utm_source=api",
+   "verdict": "GO (warm channel only)",
+   "years": 4,
+   "salary": "$120,000\u2013$180,000/yr",
+   "flags": [
+    "K8s preferred"
+   ],
+   "remote": true,
+   "posted": "2026-12-30T00:03:50+00:00",
+   "found": "2026-12-30T02:35:47.140374+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 62,
+   "skills": [
+    "On-call",
+    "Runbooks",
+    "Terraform",
+    "Linux",
+    "Python",
+    "Jenkins"
+   ],
+   "gaps": [
+    "Kubernetes"
+   ],
+   "excerpt": "requirements Write Python tooling and automation to manage image builds, validation, drift detection, and regression testing Author and maintain Infrastructure as Code using Ansible, Packer, and Terraform for image configuration, provisioning, and compliance hardening Integrate image build pipelines with Jenkins and GitLab CI, and publish artifacts via Artifactory Manage image lifecycle across the CI/CD fleet including provisioning, deployment, and decommission Collaborate with security and compliance teams to ensure images meet CrowdStrike's security standards and pass automated scanning Respond to and resolve image-related production issues across the CI/CD fleet Partner with product engineering teams to evaluate and onboard new toolchain requirements Contribute to documentation, runbooks, and knowledge transfer within the team What You'll Need: US Citizen or Green Card holder Strong \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/kinsta/jobs/support-engineer-amers-ftc",
    "title": "Support Engineer - AMERS - FTC",
