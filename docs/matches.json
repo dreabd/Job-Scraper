@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-30T23:05:58.090652+00:00",
+ "updated": "2026-12-30T23:36:00.505356+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/topgolf/jobs/infrastructure-engineer-i",
+   "title": "Infrastructure Engineer I",
+   "company": "Topgolf",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/topgolf/jobs/infrastructure-engineer-i?utm_source=api",
+   "verdict": "GO",
+   "years": 2,
+   "salary": "",
+   "flags": [],
+   "remote": true,
+   "posted": "2026-12-30T22:06:04+00:00",
+   "found": "2026-12-30T23:36:00.505356+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 64,
+   "skills": [
+    "Incident response",
+    "Monitoring"
+   ],
+   "gaps": [],
+   "excerpt": "Qualifications: 2+ Years Infrastructure Engineering Experience 5+ Years IT related field Experience Advanced knowledge in virtualization of servers including VMware tool suite (ESXi, vCenter, vROPS, vRNI, vRB, Horizon, etc.), Advanced networking expertise including firewall, VPNs, Switching, routing, IP, DNS, DHCP, LAN/WAN/WLAN, cabling. Knowledge in Data replication strategy and Data back-up technologies. Knowledge in Application Load Balancing. Advanced knowledge of Active Directory and Group Policy. As well as knowledge in Azure (entra ID, Endpoint manager, etc.) Expert Knowledge in Operating Systems (Windows desktop and server OS and ubuntu) Working understanding of code and scripting (PowerShell) for automation. Strong analysis and problem-solving skills. Strong written and verbal communication skills, necessary for collaborating with clients and team members. BENEFITS Free Play & \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/crowdstrike/jobs/infrastructure-engineer-techops-cicd-image-management",
    "title": "Infrastructure Engineer, TechOps CICD Image Management",
