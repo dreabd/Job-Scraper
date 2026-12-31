@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-31T23:05:47.946879+00:00",
+ "updated": "2026-12-31T23:35:39.327775+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/peraton/jobs/interface-integration-engineer",
+   "title": "Interface Integration Engineer",
+   "company": "Peraton",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/peraton/jobs/interface-integration-engineer?utm_source=api",
+   "verdict": "GO",
+   "years": 2,
+   "salary": "$80,000\u2013$128,000/yr",
+   "flags": [
+    "clearance",
+    "contract?"
+   ],
+   "remote": true,
+   "posted": "2026-12-31T22:51:45+00:00",
+   "found": "2026-12-31T23:35:39.327775+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 65,
+   "skills": [
+    "Runbooks",
+    "Terraform",
+    "Python",
+    "Jenkins",
+    "AWS",
+    "Monitoring"
+   ],
+   "gaps": [
+    "Java",
+    "Security clearance"
+   ],
+   "excerpt": "Qualifications Basic Qualifications: Must be a U.S. Citizen with the ability to obtain and maintain the required Public Trust level clearance Bachelor\u2019s degree and 5 years of experience, or a High School diploma or equivalent and 9 years 5 years in integration engineering, API development, or middleware development 2+ years of direct experience integrating IAM or identity platforms (ID.me, Okta, ForgeRock, Ping, etc.) Hands-on experience with ServiceNow to include integrations (REST APIs, MID Server, Flow Designer) Experience with ELK Stack to include Logstash pipelines, Elasticsearch indexing/querying, Kibana dashboards & alerting Experience working in agile/scrum environments Experience in REST APIs, JSON/XML, HTTP protocols, webhooks, API gateways, Postman Experience in Authentication & Security Experience in Python, JavaScript/Node.js, Java, Shell/PowerShell iPaaS Tools proficiency \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/topgolf/jobs/infrastructure-engineer-i",
    "title": "Infrastructure Engineer I",
