@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:05:46.043798+00:00",
+ "updated": "2027-01-01T18:35:48.080182+00:00",
  "jobs": [
   {
    "id": "hm:https://himalayas.app/companies/peraton/jobs/interface-integration-engineer",
@@ -3891,34 +3891,6 @@
    "remote": false,
    "posted": "2026-11-17T15:31:41-05:00",
    "found": "2026-11-17T23:46:04.631902+00:00"
-  },
-  {
-   "id": "wd:crowdstrike:/job/USA---Remote/Professional-Services-Technical-Operations-Engineer--Agentic-AI--Remote-_R30910",
-   "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
-   "company": "CrowdStrike",
-   "location": "USA - Remote",
-   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Professional-Services-Technical-Operations-Engineer--Agentic-AI--Remote-_R30910",
-   "verdict": "MAYBE (years not stated)",
-   "years": null,
-   "salary": "",
-   "flags": [],
-   "remote": true,
-   "posted": "2026-11-16T18:28:28.061880+00:00",
-   "found": "2026-11-17T18:30:11.264404+00:00"
-  },
-  {
-   "id": "wd:crowdstrike:/job/USA---Remote-CA/DevOps-Engineer--Remote-_R30873",
-   "title": "DevOps Engineer (Remote)",
-   "company": "CrowdStrike",
-   "location": "USA - Remote, CA",
-   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/DevOps-Engineer--Remote-_R30873",
-   "verdict": "MAYBE (years not stated)",
-   "years": null,
-   "salary": "",
-   "flags": [],
-   "remote": true,
-   "posted": "2026-11-16T18:28:28.061878+00:00",
-   "found": "2026-11-17T18:30:11.264404+00:00"
   }
  ]
 }
