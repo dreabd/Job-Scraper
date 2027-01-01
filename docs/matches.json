@@ -1,6 +1,33 @@
 {
- "updated": "2027-01-01T23:05:52.884957+00:00",
+ "updated": "2027-01-01T23:35:53.772647+00:00",
  "jobs": [
+  {
+   "id": "hm:https://himalayas.app/companies/medreview-inc/jobs/application-support-analyst",
+   "title": "Application Support Analyst",
+   "company": "MedReview Inc.",
+   "location": "Remote - United States",
+   "url": "https://himalayas.app/companies/medreview-inc/jobs/application-support-analyst?utm_source=api",
+   "verdict": "GO",
+   "years": 2,
+   "salary": "$80,000\u2013$90,000/yr",
+   "flags": [],
+   "remote": true,
+   "posted": "2027-01-01T21:26:48+00:00",
+   "found": "2027-01-01T23:35:53.772647+00:00",
+   "favorite": false,
+   "source": "hm",
+   "fit": 79,
+   "skills": [
+    "Incident response",
+    "Root cause analysis",
+    "SQL",
+    "Python",
+    "Monitoring"
+   ],
+   "gaps": [],
+   "excerpt": "Qualifications 2\u20135 years of experience in application support, production support, IT operations, or a related technical role. Experience supporting business-critical applications in a production environment. Strong knowledge of SQL and relational database concepts. Hands-on experience troubleshooting application and database-related issues. Experience analyzing application logs, system errors, and production incidents. Familiarity with incident management processes, ticketing systems, and SLA requirements. Understanding of batch processing, ETL workflows, and application interfaces. Experience troubleshooting APIs, web services, and system integrations. Strong analytical, problem-solving, and critical-thinking skills. Excellent organizational skills with strong attention to detail. Effective written and verbal communication skills. Ability to manage multiple priorities and resolve \u2026",
+   "workplace": "Remote"
+  },
   {
    "id": "hm:https://himalayas.app/companies/peraton/jobs/interface-integration-engineer",
    "title": "Interface Integration Engineer",
